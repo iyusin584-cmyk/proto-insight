@@ -272,35 +272,42 @@
       ],
       "evidence": {
         "lines": [
-          "상대 전적: 우리카드 우리WON은 최근 현대캐피탈 스카이워커스전에서 세트스코어 0대3으로 패배하는 등 상대로부터 벽을 넘지 못하는 모습을 보였습니다.",
-          "종합: 우리카드 우리WON은 최근 현대캐피탈 스카이워커스전 상대 전적 열세로 인해 불리합니다."
+          "원정팀 최근 경기: 현대캐피탈은 최근 우리카드전에서 범실 30개를 기록하며 1-3으로 패해 4연승이 무산되었습니다.",
+          "홈팀 최근 경기: 우리카드는 대체 외국인 선수 비예나가 4경기 118득점을 올리며 활약하고 현대캐피탈 원정에서도 승리했습니다.",
+          "종합: 우리카드가 최근 맞대결 승리와 외국인 선수 비예나의 좋은 활약을 바탕으로 유리하다."
         ],
         "sources": [
-          "https://www.sportschosun.com/volleyball/2026-01-18/202601180100102820014180"
+          "https://www.kspnet.co.kr/news/view.php?bIdx=7526",
+          "https://www.youtube.com/watch?v=EuTmnEq-nnc"
         ],
         "factors": [
           {
-            "label": "상대 전적",
+            "label": "원정팀 최근 경기",
             "side": "away",
             "strength": 2,
             "delta_pp": -2.45
+          },
+          {
+            "label": "홈팀 최근 경기",
+            "side": "home",
+            "strength": 2,
+            "delta_pp": 2.45
           }
         ],
         "adjusted_probs": [
-          41.8,
-          58.2
+          44.3,
+          55.7
         ],
-        "total_pp": -2.45,
-        "updated_at": "2026-12-31 10:30"
+        "total_pp": 0.0,
+        "updated_at": "2026-12-31 17:32"
       },
       "grade": {
-        "grade": "C",
-        "score": 17.3,
+        "grade": "D",
+        "score": 8.6,
         "pick": "패",
-        "pick_prob": 58.2,
+        "pick_prob": 55.7,
         "reasons": [
-          "최고 확률 58.2%",
-          "근거가 +2.5%p 뒷받침"
+          "최고 확률 55.7%"
         ]
       },
       "players": {
@@ -531,205 +538,93 @@
       ],
       "evidence": {
         "lines": [
-          "홈팀 최근 경기: 한국도로공사는 최근 연승과 홈 경기 연승을 달리며 안정적인 공격 조합과 높은 위기관리 능력을 보여주고 있습니다.",
-          "원정팀 최근 경기: 현대건설은 체력적 부담과 수비 조직력 문제, 핵심 자원인 카리의 미완인 몸 상태 등으로 어려움을 겪고 있습니다.",
-          "종합: 한국도로공사는 홈 경기 이점과 안정적인 전력을 갖춘 반면, 현대건설은 선수 컨디션 난조와 체력적 부담을 안고 있어 홈팀이 유리합니다."
+          "상대 전적: 이전 맞대결에서 도로공사가 현대건설을 세트스코어 3-1로 꺾었습니다.",
+          "원정팀 최근 경기: 현대건설은 이전 맞대결에서 리시브 난조로 패배했습니다.",
+          "종합: 역대 전적에서 승리한 한국도로공사가 유리합니다."
         ],
         "sources": [
-          "https://savremenisport.com/bbs/board.php?bo_table=analysis&wr_id=521"
+          "https://www.jemin.com/news/articleView.html?idxno=852147"
         ],
         "factors": [
           {
-            "label": "홈팀 최근 경기",
-            "side": "home",
-            "strength": 3,
-            "delta_pp": 3.56
+            "label": "상대 전적",
+            "side": "away",
+            "strength": 2,
+            "delta_pp": -2.12
           },
           {
             "label": "원정팀 최근 경기",
             "side": "home",
-            "strength": 3,
-            "delta_pp": 3.73
+            "strength": 2,
+            "delta_pp": 2.12
           }
         ],
         "adjusted_probs": [
-          38.9,
-          61.1
+          31.6,
+          68.4
         ],
-        "total_pp": 7.28,
-        "updated_at": "2026-12-31 10:31"
+        "total_pp": 0.0,
+        "updated_at": "2026-12-31 17:32"
       },
       "grade": {
-        "grade": "C",
-        "score": 12.1,
+        "grade": "B",
+        "score": 27.6,
         "pick": "패",
-        "pick_prob": 61.1,
+        "pick_prob": 68.4,
         "reasons": [
-          "최고 확률 61.1%",
-          "근거가 -7.3%p 반대",
-          "상대 우려 지수가 더 높음"
+          "최고 확률 68.4%"
         ]
       },
       "players": {
-        "home": [
-          {
-            "name": "양효진",
-            "position": "MB",
-            "role": "미들블로커 핵심",
-            "ace": true,
-            "importance": 3,
-            "status": "unknown",
-            "detail": "팀의 주축 미들블로커로 전력의 핵심적인 역할을 담당"
-          },
-          {
-            "name": "모마",
-            "position": "OP",
-            "role": "외국인 득점원",
-            "ace": false,
-            "importance": 3,
-            "status": "unknown",
-            "detail": "재계약을 완료한 팀의 주력 외국인 아포짓 스파이커"
-          },
-          {
-            "name": "위파위",
-            "position": "OH",
-            "role": "아시아쿼터 공수 조율",
-            "ace": false,
-            "importance": 2,
-            "status": "unknown",
-            "detail": "재계약한 태국 출신의 아시아쿼터 아웃사이드 히터"
-          },
-          {
-            "name": "김다인",
-            "position": "S",
-            "role": "주전 세터",
-            "ace": false,
-            "importance": 2,
-            "status": "unknown",
-            "detail": "안정적인 경기 운영을 맡고 있는 팀의 주전 세터"
-          },
-          {
-            "name": "정지윤",
-            "position": "OH",
-            "role": "측면 공격수",
-            "ace": false,
-            "importance": 2,
-            "status": "unknown",
-            "detail": "FA 자격 취득 후 현대건설과 재계약한 아웃사이드 히터"
-          }
-        ],
+        "home": [],
         "away": [
           {
-            "name": "김현지",
-            "position": "",
-            "role": "복귀전 득점 자원",
+            "name": "이예은",
+            "position": "아웃사이드 히터",
+            "role": "원포인트 서버",
             "ace": true,
-            "importance": 2,
+            "importance": 3,
             "status": "unknown",
-            "detail": "7년 만의 V리그 복귀전에서 첫 득점을 기록한 선수"
+            "detail": "신인 드래프트로 입단해 교체로 출전함"
           }
         ]
       },
       "risk": {
         "home": {
-          "score": 28.5,
-          "level": "보통",
+          "score": null,
+          "level": "자료 부족",
+          "ace": null,
+          "concerns": []
+        },
+        "away": {
+          "score": 10.5,
+          "level": "낮음",
           "ace": {
-            "name": "양효진",
-            "position": "MB",
-            "role": "미들블로커 핵심",
+            "name": "이예은",
+            "position": "아웃사이드 히터",
+            "role": "원포인트 서버",
             "ace": true,
             "importance": 3,
             "status": "unknown",
-            "detail": "팀의 주축 미들블로커로 전력의 핵심적인 역할을 담당"
+            "detail": "신인 드래프트로 입단해 교체로 출전함"
           },
           "concerns": [
             {
-              "name": "양효진",
-              "position": "MB",
-              "role": "미들블로커 핵심",
+              "name": "이예은",
+              "position": "아웃사이드 히터",
+              "role": "원포인트 서버",
               "ace": true,
               "importance": 3,
               "status": "unknown",
-              "detail": "팀의 주축 미들블로커로 전력의 핵심적인 역할을 담당",
+              "detail": "신인 드래프트로 입단해 교체로 출전함",
               "risk": 10.5,
-              "share": 32.6
-            },
-            {
-              "name": "모마",
-              "position": "OP",
-              "role": "외국인 득점원",
-              "ace": false,
-              "importance": 3,
-              "status": "unknown",
-              "detail": "재계약을 완료한 팀의 주력 외국인 아포짓 스파이커",
-              "risk": 8.2,
-              "share": 25.6
-            },
-            {
-              "name": "위파위",
-              "position": "OH",
-              "role": "아시아쿼터 공수 조율",
-              "ace": false,
-              "importance": 2,
-              "status": "unknown",
-              "detail": "재계약한 태국 출신의 아시아쿼터 아웃사이드 히터",
-              "risk": 4.5,
-              "share": 14.0
-            },
-            {
-              "name": "김다인",
-              "position": "S",
-              "role": "주전 세터",
-              "ace": false,
-              "importance": 2,
-              "status": "unknown",
-              "detail": "안정적인 경기 운영을 맡고 있는 팀의 주전 세터",
-              "risk": 4.5,
-              "share": 14.0
-            },
-            {
-              "name": "정지윤",
-              "position": "OH",
-              "role": "측면 공격수",
-              "ace": false,
-              "importance": 2,
-              "status": "unknown",
-              "detail": "FA 자격 취득 후 현대건설과 재계약한 아웃사이드 히터",
-              "risk": 4.5,
-              "share": 14.0
-            }
-          ]
-        },
-        "away": {
-          "score": 6.8,
-          "level": "낮음",
-          "ace": {
-            "name": "김현지",
-            "position": "",
-            "role": "복귀전 득점 자원",
-            "ace": true,
-            "importance": 2,
-            "status": "unknown",
-            "detail": "7년 만의 V리그 복귀전에서 첫 득점을 기록한 선수"
-          },
-          "concerns": [
-            {
-              "name": "김현지",
-              "position": "",
-              "role": "복귀전 득점 자원",
-              "ace": true,
-              "importance": 2,
-              "status": "unknown",
-              "detail": "7년 만의 V리그 복귀전에서 첫 득점을 기록한 선수",
-              "risk": 6.8,
               "share": 100.0
             }
           ]
         },
-        "verdict": "현대건설 힐스테이트 쪽 부상 우려가 상대적으로 큽니다",
-        "max_score": 28.5,
-        "updated_at": "2026-12-31 10:31"
+        "verdict": "확인된 부상 우려는 크지 않습니다",
+        "max_score": 10.5,
+        "updated_at": "2026-12-31 17:32"
       }
     }
   ],
