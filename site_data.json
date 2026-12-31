@@ -1,0 +1,978 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-31 11:37",
+  "date": "2026-12-31",
+  "matches": [
+    {
+      "id": "677",
+      "time": "2026-12-31 10:00",
+      "league": "NBA",
+      "home": "시카고 불스",
+      "away": "보스턴 셀틱스",
+      "market": "농구 승패",
+      "deadline": "2026-12-31 10:00",
+      "labels": [
+        "승",
+        "패"
+      ],
+      "odds": [
+        4.33,
+        1.12
+      ],
+      "probs": [
+        20.6,
+        79.4
+      ],
+      "payout_rate": 89.0,
+      "prev_odds": [
+        4.85,
+        1.09
+      ],
+      "prev_probs": [
+        18.4,
+        81.6
+      ],
+      "odds_changed_at": "2026-12-31 09:22",
+      "expected_score": {
+        "kind": "points",
+        "home": 107.93590647981672,
+        "away": 119.7883596702333,
+        "display": "108 : 120",
+        "label": "예상 스코어 (시장 역산)",
+        "detail": "예상 총점 228점 · 점수 차 11.9점 (원정 우세)",
+        "basis": "핸디캡 +11.5 · 언더오버 227.5 기준"
+      },
+      "markets": [
+        {
+          "id": "677",
+          "market": "농구 승패",
+          "type": "일반 승패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 4.33,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 1.12,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "678",
+          "market": "농구 핸디캡",
+          "type": "일반 소수핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.82,
+              "line": 11.5
+            },
+            {
+              "label": "패",
+              "odds": 1.74,
+              "line": -11.5
+            }
+          ]
+        },
+        {
+          "id": "679",
+          "market": "농구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.8,
+              "line": 227.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.76,
+              "line": 227.5
+            }
+          ]
+        },
+        {
+          "id": "680",
+          "market": "농구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": [
+        {
+          "time": "2026-12-31 09:22",
+          "home_prob": 18.4
+        },
+        {
+          "time": "2026-12-31 11:37",
+          "home_prob": 20.6
+        }
+      ],
+      "evidence": null,
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "681",
+      "time": "2026-12-31 11:00",
+      "league": "NBA",
+      "home": "피닉스 선즈",
+      "away": "필라델피아 76s",
+      "market": "농구 승패",
+      "deadline": "2026-12-31 11:00",
+      "labels": [
+        "승",
+        "패"
+      ],
+      "odds": [
+        1.52,
+        2.15
+      ],
+      "probs": [
+        58.6,
+        41.4
+      ],
+      "payout_rate": 89.0,
+      "prev_odds": [
+        1.48,
+        2.23
+      ],
+      "prev_probs": [
+        60.1,
+        39.9
+      ],
+      "odds_changed_at": "2026-12-31 09:22",
+      "expected_score": {
+        "kind": "points",
+        "home": 112.65206511706815,
+        "away": 109.06628632133221,
+        "display": "113 : 109",
+        "label": "예상 스코어 (시장 역산)",
+        "detail": "예상 총점 222점 · 점수 차 3.6점 (홈 우세)",
+        "basis": "핸디캡 -3.5 · 언더오버 221.5 기준"
+      },
+      "markets": [
+        {
+          "id": "681",
+          "market": "농구 승패",
+          "type": "일반 승패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.52,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 2.15,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "682",
+          "market": "농구 핸디캡",
+          "type": "일반 소수핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.77,
+              "line": -3.5
+            },
+            {
+              "label": "패",
+              "odds": 1.79,
+              "line": 3.5
+            }
+          ]
+        },
+        {
+          "id": "683",
+          "market": "농구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.8,
+              "line": 221.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.76,
+              "line": 221.5
+            }
+          ]
+        },
+        {
+          "id": "684",
+          "market": "농구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": [
+        {
+          "time": "2026-12-31 09:22",
+          "home_prob": 60.1
+        },
+        {
+          "time": "2026-12-31 11:37",
+          "home_prob": 58.6
+        }
+      ],
+      "evidence": null,
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "685",
+      "time": "2026-12-31 11:00",
+      "league": "NBA",
+      "home": "유타 재즈",
+      "away": "뉴욕 닉스",
+      "market": "농구 승패",
+      "deadline": "2026-12-31 11:00",
+      "labels": [
+        "승",
+        "패"
+      ],
+      "odds": [
+        2.54,
+        1.37
+      ],
+      "probs": [
+        35.0,
+        65.0
+      ],
+      "payout_rate": 89.0,
+      "prev_odds": [
+        null,
+        null
+      ],
+      "prev_probs": null,
+      "odds_changed_at": null,
+      "expected_score": {
+        "kind": "points",
+        "home": 110.06353006066519,
+        "away": 115.21417535983468,
+        "display": "110 : 115",
+        "label": "예상 스코어 (시장 역산)",
+        "detail": "예상 총점 225점 · 점수 차 5.2점 (원정 우세)",
+        "basis": "핸디캡 +5.5 · 언더오버 225.5 기준"
+      },
+      "markets": [
+        {
+          "id": "685",
+          "market": "농구 승패",
+          "type": "일반 승패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 2.54,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 1.37,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "686",
+          "market": "농구 핸디캡",
+          "type": "일반 소수핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.74,
+              "line": 5.5
+            },
+            {
+              "label": "패",
+              "odds": 1.82,
+              "line": -5.5
+            }
+          ]
+        },
+        {
+          "id": "687",
+          "market": "농구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.76,
+              "line": 225.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.8,
+              "line": 225.5
+            }
+          ]
+        },
+        {
+          "id": "688",
+          "market": "농구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": null,
+      "evidence": null,
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "689",
+      "time": "2026-12-31 12:00",
+      "league": "NBA",
+      "home": "골든스테이트 워리어스",
+      "away": "휴스턴 로케츠",
+      "market": "농구 승패",
+      "deadline": "2026-12-31 12:00",
+      "labels": [
+        "승",
+        "패"
+      ],
+      "odds": [
+        2.3,
+        1.45
+      ],
+      "probs": [
+        38.7,
+        61.3
+      ],
+      "payout_rate": 88.9,
+      "prev_odds": [
+        3.15,
+        1.24
+      ],
+      "prev_probs": [
+        28.2,
+        71.8
+      ],
+      "odds_changed_at": "2026-12-31 07:25",
+      "expected_score": {
+        "kind": "points",
+        "home": 108.29809133611325,
+        "away": 112.3105887962228,
+        "display": "108 : 112",
+        "label": "예상 스코어 (시장 역산)",
+        "detail": "예상 총점 221점 · 점수 차 4.0점 (원정 우세)",
+        "basis": "핸디캡 +3.5 · 언더오버 220.5 기준"
+      },
+      "markets": [
+        {
+          "id": "689",
+          "market": "농구 승패",
+          "type": "일반 승패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 2.3,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 1.45,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "690",
+          "market": "농구 핸디캡",
+          "type": "일반 소수핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.84,
+              "line": 3.5
+            },
+            {
+              "label": "패",
+              "odds": 1.72,
+              "line": -3.5
+            }
+          ]
+        },
+        {
+          "id": "691",
+          "market": "농구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.79,
+              "line": 220.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.77,
+              "line": 220.5
+            }
+          ]
+        },
+        {
+          "id": "692",
+          "market": "농구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": [
+        {
+          "time": "2026-12-31 07:25",
+          "home_prob": 28.2
+        },
+        {
+          "time": "2026-12-31 11:37",
+          "home_prob": 38.7
+        }
+      ],
+      "evidence": null,
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "693",
+      "time": "2026-12-31 17:00",
+      "league": "호주 A리그",
+      "home": "센트럴코스트 매리너스",
+      "away": "멜버른 시티",
+      "market": "축구 승무패",
+      "deadline": "2026-12-31 17:00",
+      "labels": [
+        "승",
+        "무",
+        "패"
+      ],
+      "odds": [
+        4.2,
+        3.75,
+        1.58
+      ],
+      "probs": [
+        20.9,
+        23.4,
+        55.6
+      ],
+      "payout_rate": 87.9,
+      "prev_odds": [
+        null,
+        null,
+        null
+      ],
+      "prev_probs": null,
+      "odds_changed_at": null,
+      "expected_score": {
+        "kind": "soccer",
+        "home": 0.9500000000000003,
+        "away": 1.7000000000000008,
+        "display": "1.0 : 1.7",
+        "label": "예상 득점 (포아송 역산)",
+        "detail": "가장 확률 높은 스코어 0:1 12% · 1:1 11% · 0:2 10%",
+        "basis": "승무패 확률 · 언더오버 2.5 기준"
+      },
+      "markets": [
+        {
+          "id": "693",
+          "market": "축구 승무패",
+          "type": "승무패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 4.2,
+              "line": null
+            },
+            {
+              "label": "무",
+              "odds": 3.75,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 1.58,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "694",
+          "market": "축구 핸디캡",
+          "type": "일반 정수핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 2.15,
+              "line": 1.0
+            },
+            {
+              "label": "무",
+              "odds": 3.4,
+              "line": -1.0
+            },
+            {
+              "label": "패",
+              "odds": 2.65,
+              "line": -1.0
+            }
+          ]
+        },
+        {
+          "id": "695",
+          "market": "축구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 2.04,
+              "line": 2.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.58,
+              "line": 2.5
+            }
+          ]
+        },
+        {
+          "id": "696",
+          "market": "축구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.81,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.79,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": null,
+      "evidence": null,
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "697",
+      "time": "2026-12-31 19:00",
+      "league": "KBL",
+      "home": "수원KT 소닉붐",
+      "away": "고양소노 스카이거너스",
+      "market": "농구 승패",
+      "deadline": "2026-12-31 19:00",
+      "labels": [
+        "승",
+        "패"
+      ],
+      "odds": [
+        1.65,
+        1.93
+      ],
+      "probs": [
+        53.9,
+        46.1
+      ],
+      "payout_rate": 89.0,
+      "prev_odds": [
+        null,
+        null
+      ],
+      "prev_probs": null,
+      "odds_changed_at": null,
+      "expected_score": {
+        "kind": "points",
+        "home": 86.64189453700872,
+        "away": 84.94263445480821,
+        "display": "87 : 85",
+        "label": "예상 스코어 (시장 역산)",
+        "detail": "예상 총점 172점 · 점수 차 1.7점 (홈 우세)",
+        "basis": "핸디캡 -1.5 · 언더오버 171.5 기준"
+      },
+      "markets": [
+        {
+          "id": "697",
+          "market": "농구 승패",
+          "type": "일반 승패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.65,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 1.93,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "698",
+          "market": "농구 승5패",
+          "type": "승N패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 2.3,
+              "line": null
+            },
+            {
+              "label": "5",
+              "odds": 2.9,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 2.8,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "699",
+          "market": "농구 핸디캡",
+          "type": "일반 소수핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.75,
+              "line": -1.5
+            },
+            {
+              "label": "패",
+              "odds": 1.81,
+              "line": 1.5
+            }
+          ]
+        },
+        {
+          "id": "700",
+          "market": "농구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.79,
+              "line": 171.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.77,
+              "line": 171.5
+            }
+          ]
+        },
+        {
+          "id": "701",
+          "market": "농구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": null,
+      "evidence": null,
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "702",
+      "time": "2026-12-31 19:00",
+      "league": "KOVO 남자",
+      "home": "우리카드 우리WON",
+      "away": "현대캐피탈 스카이워커스",
+      "market": "배구 승패",
+      "deadline": "2026-12-31 19:00",
+      "labels": [
+        "승",
+        "패"
+      ],
+      "odds": [
+        1.93,
+        1.65
+      ],
+      "probs": [
+        46.1,
+        53.9
+      ],
+      "payout_rate": 89.0,
+      "prev_odds": [
+        null,
+        null
+      ],
+      "prev_probs": null,
+      "odds_changed_at": null,
+      "expected_score": {
+        "kind": "volleyball",
+        "home": 1.9362142841999999,
+        "away": 2.1833905758,
+        "display": "1 : 3",
+        "label": "예상 세트 스코어",
+        "detail": "세트 스코어 확률 1:3 21% · 2:3 20% · 3:2 17% · 예상 총득점 186점",
+        "basis": "세트핸디캡 +1.5 · 언더오버 186.5 기준"
+      },
+      "markets": [
+        {
+          "id": "702",
+          "market": "배구 승패",
+          "type": "일반 승패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.93,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 1.65,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "703",
+          "market": "배구 세트핸디캡",
+          "type": "일반 세트핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.43,
+              "line": 1.5
+            },
+            {
+              "label": "패",
+              "odds": 2.36,
+              "line": -1.5
+            }
+          ]
+        },
+        {
+          "id": "704",
+          "market": "배구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.78,
+              "line": 186.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.78,
+              "line": 186.5
+            }
+          ]
+        },
+        {
+          "id": "705",
+          "market": "배구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": null,
+      "evidence": null,
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "706",
+      "time": "2026-12-31 19:00",
+      "league": "KOVO 여자",
+      "home": "현대건설 힐스테이트",
+      "away": "한국도로공사 하이패스",
+      "market": "배구 승패",
+      "deadline": "2026-12-31 19:00",
+      "labels": [
+        "승",
+        "패"
+      ],
+      "odds": [
+        2.82,
+        1.3
+      ],
+      "probs": [
+        31.6,
+        68.4
+      ],
+      "payout_rate": 89.0,
+      "prev_odds": [
+        null,
+        null
+      ],
+      "prev_probs": null,
+      "odds_changed_at": null,
+      "expected_score": {
+        "kind": "volleyball",
+        "home": 1.4893660541999998,
+        "away": 2.5359476058,
+        "display": "1 : 3",
+        "label": "예상 세트 스코어",
+        "detail": "세트 스코어 확률 1:3 28% · 0:3 25% · 2:3 21% · 예상 총득점 178점",
+        "basis": "세트핸디캡 +1.5 · 언더오버 178.5 기준"
+      },
+      "markets": [
+        {
+          "id": "706",
+          "market": "배구 승패",
+          "type": "일반 승패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 2.82,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 1.3,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "707",
+          "market": "배구 세트핸디캡",
+          "type": "일반 세트핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.92,
+              "line": 1.5
+            },
+            {
+              "label": "패",
+              "odds": 1.66,
+              "line": -1.5
+            }
+          ]
+        },
+        {
+          "id": "708",
+          "market": "배구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.78,
+              "line": 178.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.78,
+              "line": 178.5
+            }
+          ]
+        },
+        {
+          "id": "709",
+          "market": "배구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": null,
+      "evidence": null,
+      "players": null,
+      "risk": null
+    }
+  ],
+  "report": {
+    "total": 0,
+    "pending": 0,
+    "hits": 0,
+    "hit_rate": null,
+    "avg_pick_prob": null,
+    "metrics": null,
+    "calibration": [],
+    "by_league": [],
+    "recent": []
+  }
+}
