@@ -1,593 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31 12:51",
+  "generated_at": "2026-12-31 17:32",
   "date": "2026-12-31",
   "matches": [
-    {
-      "id": "689",
-      "time": "2026-12-31 12:00",
-      "league": "NBA",
-      "home": "골든스테이트 워리어스",
-      "away": "휴스턴 로케츠",
-      "market": "농구 승패",
-      "deadline": "2026-12-31 12:00",
-      "labels": [
-        "승",
-        "패"
-      ],
-      "odds": [
-        2.3,
-        1.45
-      ],
-      "probs": [
-        38.7,
-        61.3
-      ],
-      "payout_rate": 88.9,
-      "prev_odds": [
-        3.15,
-        1.24
-      ],
-      "prev_probs": [
-        28.2,
-        71.8
-      ],
-      "odds_changed_at": "2026-12-31 07:25",
-      "expected_score": {
-        "kind": "points",
-        "home": 108.29809133611325,
-        "away": 112.3105887962228,
-        "display": "108 : 112",
-        "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 221점 · 점수 차 4.0점 (원정 우세)",
-        "basis": "핸디캡 +3.5 · 언더오버 220.5 기준"
-      },
-      "markets": [
-        {
-          "id": "689",
-          "market": "농구 승패",
-          "type": "일반 승패",
-          "options": [
-            {
-              "label": "승",
-              "odds": 2.3,
-              "line": null
-            },
-            {
-              "label": "패",
-              "odds": 1.45,
-              "line": null
-            }
-          ]
-        },
-        {
-          "id": "690",
-          "market": "농구 핸디캡",
-          "type": "일반 소수핸디캡",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.84,
-              "line": 3.5
-            },
-            {
-              "label": "패",
-              "odds": 1.72,
-              "line": -3.5
-            }
-          ]
-        },
-        {
-          "id": "691",
-          "market": "농구 언더오버",
-          "type": "일반 언더오버",
-          "options": [
-            {
-              "label": "언더",
-              "odds": 1.79,
-              "line": 220.5
-            },
-            {
-              "label": "오버",
-              "odds": 1.77,
-              "line": 220.5
-            }
-          ]
-        },
-        {
-          "id": "692",
-          "market": "농구 SUM",
-          "type": "일반 홀짝",
-          "options": [
-            {
-              "label": "홀",
-              "odds": 1.8,
-              "line": null
-            },
-            {
-              "label": "짝",
-              "odds": 1.8,
-              "line": null
-            }
-          ]
-        }
-      ],
-      "flow": [
-        {
-          "time": "2026-12-31 07:25",
-          "home_prob": 28.2
-        },
-        {
-          "time": "2026-12-31 11:04",
-          "home_prob": 38.7
-        },
-        {
-          "time": "2026-12-31 12:51",
-          "home_prob": 38.7
-        }
-      ],
-      "evidence": {
-        "lines": [
-          "부상·결장: 골든스테이트는 팀 최고 선수 두 명이 결장하며, 지미 버틀러까지 포함하면 세 명의 결장자가 발생했다.",
-          "부상·결장: 휴스턴은 백투백 일정으로 인해 프레드 밴블릿과 스티븐 아담스 중 한 명 또는 두 명 모두 결장할 가능성이 있다.",
-          "종합: 골든스테이트가 주축 선수들의 대거 결장이라는 큰 전력 누수를 안고 있어 휴스턴보다 불리하다."
-        ],
-        "sources": [
-          "https://m.dongqiudi.com/ko/news/555503"
-        ],
-        "factors": [
-          {
-            "label": "부상·결장",
-            "side": "away",
-            "strength": 3,
-            "delta_pp": -3.72
-          },
-          {
-            "label": "부상·결장",
-            "side": "home",
-            "strength": 2,
-            "delta_pp": 2.31
-          }
-        ],
-        "adjusted_probs": [
-          37.3,
-          62.7
-        ],
-        "total_pp": -1.41,
-        "updated_at": "2026-12-31 10:29"
-      },
-      "players": {
-        "home": [
-          {
-            "name": "스테픈 커리",
-            "position": "가드",
-            "role": "에이스",
-            "ace": true,
-            "importance": 3,
-            "status": "out",
-            "detail": "오른쪽 무릎 부상으로 결장 중"
-          },
-          {
-            "name": "지미 버틀러",
-            "position": "포워드",
-            "role": "주전 포워드",
-            "ace": false,
-            "importance": 2,
-            "status": "out",
-            "detail": "전방 십자인대 파열로 시즌 아웃"
-          }
-        ],
-        "away": [
-          {
-            "name": "케빈 듀란트",
-            "position": "포워드",
-            "role": "휴스턴 에이스",
-            "ace": true,
-            "importance": 3,
-            "status": "out",
-            "detail": "무릎 부상으로 PO 1차전 결장"
-          },
-          {
-            "name": "아멘 톰슨",
-            "position": "선수",
-            "role": "핵심 자원",
-            "ace": false,
-            "importance": 2,
-            "status": "available",
-            "detail": "팀의 주전 및 핵심 자원으로 대기"
-          },
-          {
-            "name": "알페렌 센군",
-            "position": "선수",
-            "role": "핵심 자원",
-            "ace": false,
-            "importance": 2,
-            "status": "available",
-            "detail": "휴스턴 골밑을 지키는 주전 멤버"
-          },
-          {
-            "name": "자바리 스미스 주니어",
-            "position": "선수",
-            "role": "핵심 자원",
-            "ace": false,
-            "importance": 2,
-            "status": "available",
-            "detail": "공격과 수비를 돕는 주전 포워드"
-          }
-        ]
-      },
-      "risk": {
-        "home": {
-          "score": 79.0,
-          "level": "매우 높음",
-          "ace": {
-            "name": "스테픈 커리",
-            "position": "가드",
-            "role": "에이스",
-            "ace": true,
-            "importance": 3,
-            "status": "out",
-            "detail": "오른쪽 무릎 부상으로 결장 중"
-          },
-          "concerns": [
-            {
-              "name": "스테픈 커리",
-              "position": "가드",
-              "role": "에이스",
-              "ace": true,
-              "importance": 3,
-              "status": "out",
-              "detail": "오른쪽 무릎 부상으로 결장 중",
-              "risk": 70.0,
-              "share": 70.0
-            },
-            {
-              "name": "지미 버틀러",
-              "position": "포워드",
-              "role": "주전 포워드",
-              "ace": false,
-              "importance": 2,
-              "status": "out",
-              "detail": "전방 십자인대 파열로 시즌 아웃",
-              "risk": 30.0,
-              "share": 30.0
-            }
-          ]
-        },
-        "away": {
-          "score": 70.0,
-          "level": "매우 높음",
-          "ace": {
-            "name": "케빈 듀란트",
-            "position": "포워드",
-            "role": "휴스턴 에이스",
-            "ace": true,
-            "importance": 3,
-            "status": "out",
-            "detail": "무릎 부상으로 PO 1차전 결장"
-          },
-          "concerns": [
-            {
-              "name": "케빈 듀란트",
-              "position": "포워드",
-              "role": "휴스턴 에이스",
-              "ace": true,
-              "importance": 3,
-              "status": "out",
-              "detail": "무릎 부상으로 PO 1차전 결장",
-              "risk": 70.0,
-              "share": 100.0
-            }
-          ]
-        },
-        "verdict": "가장 큰 우려: 골든스테이트 워리어스 에이스 스테픈 커리 결장 — 팀 내 우려 요인 비중 70%",
-        "max_score": 79.0,
-        "updated_at": "2026-12-31 10:29"
-      }
-    },
-    {
-      "id": "693",
-      "time": "2026-12-31 17:00",
-      "league": "호주 A리그",
-      "home": "센트럴코스트 매리너스",
-      "away": "멜버른 시티",
-      "market": "축구 승무패",
-      "deadline": "2026-12-31 17:00",
-      "labels": [
-        "승",
-        "무",
-        "패"
-      ],
-      "odds": [
-        4.2,
-        3.75,
-        1.58
-      ],
-      "probs": [
-        20.9,
-        23.4,
-        55.6
-      ],
-      "payout_rate": 87.9,
-      "prev_odds": [
-        null,
-        null,
-        null
-      ],
-      "prev_probs": null,
-      "odds_changed_at": null,
-      "expected_score": {
-        "kind": "soccer",
-        "home": 0.9500000000000003,
-        "away": 1.7000000000000008,
-        "display": "1.0 : 1.7",
-        "label": "예상 득점 (포아송 역산)",
-        "detail": "가장 확률 높은 스코어 0:1 12% · 1:1 11% · 0:2 10%",
-        "basis": "승무패 확률 · 언더오버 2.5 기준"
-      },
-      "markets": [
-        {
-          "id": "693",
-          "market": "축구 승무패",
-          "type": "승무패",
-          "options": [
-            {
-              "label": "승",
-              "odds": 4.2,
-              "line": null
-            },
-            {
-              "label": "무",
-              "odds": 3.75,
-              "line": null
-            },
-            {
-              "label": "패",
-              "odds": 1.58,
-              "line": null
-            }
-          ]
-        },
-        {
-          "id": "694",
-          "market": "축구 핸디캡",
-          "type": "일반 정수핸디캡",
-          "options": [
-            {
-              "label": "승",
-              "odds": 2.15,
-              "line": 1.0
-            },
-            {
-              "label": "무",
-              "odds": 3.4,
-              "line": -1.0
-            },
-            {
-              "label": "패",
-              "odds": 2.65,
-              "line": -1.0
-            }
-          ]
-        },
-        {
-          "id": "695",
-          "market": "축구 언더오버",
-          "type": "일반 언더오버",
-          "options": [
-            {
-              "label": "언더",
-              "odds": 2.04,
-              "line": 2.5
-            },
-            {
-              "label": "오버",
-              "odds": 1.58,
-              "line": 2.5
-            }
-          ]
-        },
-        {
-          "id": "696",
-          "market": "축구 SUM",
-          "type": "일반 홀짝",
-          "options": [
-            {
-              "label": "홀",
-              "odds": 1.81,
-              "line": null
-            },
-            {
-              "label": "짝",
-              "odds": 1.79,
-              "line": null
-            }
-          ]
-        }
-      ],
-      "flow": [
-        {
-          "time": "2026-12-31 11:04",
-          "home_prob": 20.9
-        },
-        {
-          "time": "2026-12-31 12:51",
-          "home_prob": 20.9
-        }
-      ],
-      "evidence": {
-        "lines": [
-          "부상·결장: 센트럴코스트는 주요 선수인 탭, 디 피지오, 두아르테, 에드먼드손 등이 결장합니다.",
-          "부상·결장: 멜버른 시티는 포포비치, 나부트, 틸리오, 카푸토 등이 결장합니다.",
-          "종합: 양 팀 모두 주전 선수들의 부상 공백이 있어 비슷한 전력 누수를 안고 경기에 임합니다."
-        ],
-        "sources": [
-          "https://hotssul.com/bbs/board.php?bo_table=sports&wr_id=426&sca=%EC%B6%95%EA%B5%AC"
-        ],
-        "factors": [
-          {
-            "label": "부상·결장",
-            "side": "away",
-            "strength": 3,
-            "delta_pp": -2.15
-          },
-          {
-            "label": "부상·결장",
-            "side": "home",
-            "strength": 3,
-            "delta_pp": 2.18
-          }
-        ],
-        "adjusted_probs": [
-          20.9,
-          23.4,
-          55.7
-        ],
-        "total_pp": 0.02,
-        "updated_at": "2026-12-31 10:29"
-      },
-      "players": {
-        "home": [
-          {
-            "name": "세인즈버리",
-            "position": "수비수",
-            "role": "수비의 중심",
-            "ace": false,
-            "importance": 2,
-            "status": "out",
-            "detail": "부상으로 명단에서 제외됨"
-          },
-          {
-            "name": "대니얼 스칼렛",
-            "position": "공격수",
-            "role": "공격 자원",
-            "ace": false,
-            "importance": 2,
-            "status": "out",
-            "detail": "부상으로 전력에서 이탈함"
-          }
-        ],
-        "away": [
-          {
-            "name": "제이미 마클라렌",
-            "position": "공격수",
-            "role": "득점 에이스",
-            "ace": true,
-            "importance": 3,
-            "status": "unknown",
-            "detail": "탁월한 득점력을 지닌 공격수"
-          },
-          {
-            "name": "아노폴로",
-            "position": "미드필더",
-            "role": "패스 플레이 조율",
-            "ace": false,
-            "importance": 2,
-            "status": "unknown",
-            "detail": "정교한 패스로 경기를 조율함"
-          },
-          {
-            "name": "리처드 윌킨슨",
-            "position": "수비수",
-            "role": "수비 안정화",
-            "ace": false,
-            "importance": 2,
-            "status": "unknown",
-            "detail": "수비에서 중요한 역할을 담당함"
-          }
-        ]
-      },
-      "risk": {
-        "home": {
-          "score": 51.0,
-          "level": "높음",
-          "ace": {
-            "name": "세인즈버리",
-            "position": "수비수",
-            "role": "수비의 중심",
-            "ace": false,
-            "importance": 2,
-            "status": "out",
-            "detail": "부상으로 명단에서 제외됨"
-          },
-          "concerns": [
-            {
-              "name": "세인즈버리",
-              "position": "수비수",
-              "role": "수비의 중심",
-              "ace": false,
-              "importance": 2,
-              "status": "out",
-              "detail": "부상으로 명단에서 제외됨",
-              "risk": 30.0,
-              "share": 50.0
-            },
-            {
-              "name": "대니얼 스칼렛",
-              "position": "공격수",
-              "role": "공격 자원",
-              "ace": false,
-              "importance": 2,
-              "status": "out",
-              "detail": "부상으로 전력에서 이탈함",
-              "risk": 30.0,
-              "share": 50.0
-            }
-          ]
-        },
-        "away": {
-          "score": 18.4,
-          "level": "보통",
-          "ace": {
-            "name": "제이미 마클라렌",
-            "position": "공격수",
-            "role": "득점 에이스",
-            "ace": true,
-            "importance": 3,
-            "status": "unknown",
-            "detail": "탁월한 득점력을 지닌 공격수"
-          },
-          "concerns": [
-            {
-              "name": "제이미 마클라렌",
-              "position": "공격수",
-              "role": "득점 에이스",
-              "ace": true,
-              "importance": 3,
-              "status": "unknown",
-              "detail": "탁월한 득점력을 지닌 공격수",
-              "risk": 10.5,
-              "share": 53.8
-            },
-            {
-              "name": "아노폴로",
-              "position": "미드필더",
-              "role": "패스 플레이 조율",
-              "ace": false,
-              "importance": 2,
-              "status": "unknown",
-              "detail": "정교한 패스로 경기를 조율함",
-              "risk": 4.5,
-              "share": 23.1
-            },
-            {
-              "name": "리처드 윌킨슨",
-              "position": "수비수",
-              "role": "수비 안정화",
-              "ace": false,
-              "importance": 2,
-              "status": "unknown",
-              "detail": "수비에서 중요한 역할을 담당함",
-              "risk": 4.5,
-              "share": 23.1
-            }
-          ]
-        },
-        "verdict": "가장 큰 우려: 센트럴코스트 매리너스 세인즈버리 결장 — 팀 내 우려 요인 비중 50%",
-        "max_score": 51.0,
-        "updated_at": "2026-12-31 10:30"
-      }
-    },
     {
       "id": "697",
       "time": "2026-12-31 19:00",
@@ -615,15 +30,7 @@
       ],
       "prev_probs": null,
       "odds_changed_at": null,
-      "expected_score": {
-        "kind": "points",
-        "home": 86.64189453700872,
-        "away": 84.94263445480821,
-        "display": "87 : 85",
-        "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 172점 · 점수 차 1.7점 (홈 우세)",
-        "basis": "핸디캡 -1.5 · 언더오버 171.5 기준"
-      },
+      "expected_score": null,
       "markets": [
         {
           "id": "697",
@@ -654,12 +61,12 @@
             },
             {
               "label": "5",
-              "odds": 2.9,
+              "odds": 2.8,
               "line": null
             },
             {
               "label": "패",
-              "odds": 2.8,
+              "odds": 2.9,
               "line": null
             }
           ]
@@ -678,23 +85,6 @@
               "label": "패",
               "odds": 1.81,
               "line": 1.5
-            }
-          ]
-        },
-        {
-          "id": "700",
-          "market": "농구 언더오버",
-          "type": "일반 언더오버",
-          "options": [
-            {
-              "label": "언더",
-              "odds": 1.79,
-              "line": 171.5
-            },
-            {
-              "label": "오버",
-              "odds": 1.77,
-              "line": 171.5
             }
           ]
         },
@@ -722,7 +112,7 @@
           "home_prob": 53.9
         },
         {
-          "time": "2026-12-31 12:51",
+          "time": "2026-12-31 17:32",
           "home_prob": 53.9
         }
       ],
@@ -749,6 +139,15 @@
         "total_pp": 0.0,
         "updated_at": "2026-12-31 10:30"
       },
+      "grade": {
+        "grade": "D",
+        "score": 5.8,
+        "pick": "승",
+        "pick_prob": 53.9,
+        "reasons": [
+          "최고 확률 53.9%"
+        ]
+      },
       "players": null,
       "risk": null
     },
@@ -765,27 +164,30 @@
         "패"
       ],
       "odds": [
+        2.01,
+        1.6
+      ],
+      "probs": [
+        44.3,
+        55.7
+      ],
+      "payout_rate": 89.1,
+      "prev_odds": [
         1.93,
         1.65
       ],
-      "probs": [
+      "prev_probs": [
         46.1,
         53.9
       ],
-      "payout_rate": 89.0,
-      "prev_odds": [
-        null,
-        null
-      ],
-      "prev_probs": null,
-      "odds_changed_at": null,
+      "odds_changed_at": "2026-12-31 15:01",
       "expected_score": {
         "kind": "volleyball",
         "home": 1.9362142841999999,
         "away": 2.1833905758,
         "display": "1 : 3",
         "label": "예상 세트 스코어",
-        "detail": "세트 스코어 확률 1:3 21% · 2:3 20% · 3:2 17% · 예상 총득점 186점",
+        "detail": "세트 스코어 확률 1:3 21% · 2:3 20% · 3:2 17% · 예상 총득점 187점",
         "basis": "세트핸디캡 +1.5 · 언더오버 186.5 기준"
       },
       "markets": [
@@ -796,12 +198,12 @@
           "options": [
             {
               "label": "승",
-              "odds": 1.93,
+              "odds": 2.01,
               "line": null
             },
             {
               "label": "패",
-              "odds": 1.65,
+              "odds": 1.6,
               "line": null
             }
           ]
@@ -813,12 +215,12 @@
           "options": [
             {
               "label": "승",
-              "odds": 1.43,
+              "odds": 1.51,
               "line": 1.5
             },
             {
               "label": "패",
-              "odds": 2.36,
+              "odds": 2.17,
               "line": -1.5
             }
           ]
@@ -830,12 +232,12 @@
           "options": [
             {
               "label": "언더",
-              "odds": 1.78,
+              "odds": 1.83,
               "line": 186.5
             },
             {
               "label": "오버",
-              "odds": 1.78,
+              "odds": 1.73,
               "line": 186.5
             }
           ]
@@ -864,8 +266,8 @@
           "home_prob": 46.1
         },
         {
-          "time": "2026-12-31 12:51",
-          "home_prob": 46.1
+          "time": "2026-12-31 17:32",
+          "home_prob": 44.3
         }
       ],
       "evidence": {
@@ -881,15 +283,25 @@
             "label": "상대 전적",
             "side": "away",
             "strength": 2,
-            "delta_pp": -2.47
+            "delta_pp": -2.45
           }
         ],
         "adjusted_probs": [
-          43.6,
-          56.4
+          41.8,
+          58.2
         ],
-        "total_pp": -2.47,
+        "total_pp": -2.45,
         "updated_at": "2026-12-31 10:30"
+      },
+      "grade": {
+        "grade": "C",
+        "score": 17.3,
+        "pick": "패",
+        "pick_prob": 58.2,
+        "reasons": [
+          "최고 확률 58.2%",
+          "근거가 +2.5%p 뒷받침"
+        ]
       },
       "players": {
         "home": [],
@@ -1113,7 +525,7 @@
           "home_prob": 31.6
         },
         {
-          "time": "2026-12-31 12:51",
+          "time": "2026-12-31 17:32",
           "home_prob": 31.6
         }
       ],
@@ -1146,6 +558,17 @@
         ],
         "total_pp": 7.28,
         "updated_at": "2026-12-31 10:31"
+      },
+      "grade": {
+        "grade": "C",
+        "score": 12.1,
+        "pick": "패",
+        "pick_prob": 61.1,
+        "reasons": [
+          "최고 확률 61.1%",
+          "근거가 -7.3%p 반대",
+          "상대 우려 지수가 더 높음"
+        ]
       },
       "players": {
         "home": [
