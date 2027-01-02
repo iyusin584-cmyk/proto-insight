@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-02 14:01",
+  "generated_at": "2027-01-02 15:40",
   "date": "2027-01-02",
   "matches": [
     {
@@ -115,7 +115,7 @@
           "home_prob": 26.4
         },
         {
-          "time": "2027-01-02 14:01",
+          "time": "2027-01-02 15:40",
           "home_prob": 26.4
         }
       ],
@@ -439,7 +439,7 @@
           "home_prob": 49.2
         },
         {
-          "time": "2027-01-02 14:01",
+          "time": "2027-01-02 15:40",
           "home_prob": 49.2
         }
       ],
@@ -621,7 +621,7 @@
           "home_prob": 69.0
         },
         {
-          "time": "2027-01-02 14:01",
+          "time": "2027-01-02 15:40",
           "home_prob": 69.0
         }
       ],
@@ -772,7 +772,7 @@
           "home_prob": 58.6
         },
         {
-          "time": "2027-01-02 14:01",
+          "time": "2027-01-02 15:40",
           "home_prob": 58.6
         }
       ],
@@ -923,7 +923,7 @@
           "home_prob": 43.4
         },
         {
-          "time": "2027-01-02 14:01",
+          "time": "2027-01-02 15:40",
           "home_prob": 43.4
         }
       ],
@@ -1196,7 +1196,7 @@
           "home_prob": 71.8
         },
         {
-          "time": "2027-01-02 14:01",
+          "time": "2027-01-02 15:40",
           "home_prob": 71.8
         }
       ],
@@ -1542,7 +1542,7 @@
           "home_prob": 60.6
         },
         {
-          "time": "2027-01-02 14:01",
+          "time": "2027-01-02 15:40",
           "home_prob": 60.6
         }
       ],
@@ -1744,7 +1744,7 @@
           "home_prob": 68.0
         },
         {
-          "time": "2027-01-02 14:01",
+          "time": "2027-01-02 15:40",
           "home_prob": 68.0
         }
       ],
@@ -2046,22 +2046,95 @@
           "home_prob": 51.4
         },
         {
-          "time": "2027-01-02 14:01",
+          "time": "2027-01-02 15:40",
           "home_prob": 51.4
         }
       ],
-      "evidence": null,
+      "evidence": {
+        "lines": [
+          "부상·결장: 브리즈번은 발카니스가 다리 부상으로 빠진다.",
+          "종합: 브리즈번 로어의 다리 부상 공백 소식이 있으나 시드니 FC에 유리한 명확한 추가 근거는 부족하다."
+        ],
+        "sources": [
+          "https://golfmasterj.tistory.com/entry/proto147-part-04"
+        ],
+        "factors": [
+          {
+            "label": "부상·결장",
+            "side": "home",
+            "strength": 2,
+            "delta_pp": 1.89
+          }
+        ],
+        "adjusted_probs": [
+          53.3,
+          24.8,
+          22.0
+        ],
+        "total_pp": 1.89,
+        "updated_at": "2027-01-02 15:40"
+      },
       "grade": {
         "grade": "D",
-        "score": 2.1,
+        "score": 8.7,
         "pick": "승",
-        "pick_prob": 51.4,
+        "pick_prob": 53.3,
         "reasons": [
-          "최고 확률 51.4%"
+          "최고 확률 53.3%",
+          "근거가 +1.9%p 뒷받침"
         ]
       },
-      "players": null,
-      "risk": null
+      "players": {
+        "home": [],
+        "away": [
+          {
+            "name": "발카니스",
+            "position": "",
+            "role": "주전 수비수",
+            "ace": true,
+            "importance": 3,
+            "status": "out",
+            "detail": "다리 부상으로 명단에서 제외됨"
+          }
+        ]
+      },
+      "risk": {
+        "home": {
+          "score": null,
+          "level": "자료 부족",
+          "ace": null,
+          "concerns": []
+        },
+        "away": {
+          "score": 70.0,
+          "level": "매우 높음",
+          "ace": {
+            "name": "발카니스",
+            "position": "",
+            "role": "주전 수비수",
+            "ace": true,
+            "importance": 3,
+            "status": "out",
+            "detail": "다리 부상으로 명단에서 제외됨"
+          },
+          "concerns": [
+            {
+              "name": "발카니스",
+              "position": "",
+              "role": "주전 수비수",
+              "ace": true,
+              "importance": 3,
+              "status": "out",
+              "detail": "다리 부상으로 명단에서 제외됨",
+              "risk": 70.0,
+              "share": 100.0
+            }
+          ]
+        },
+        "verdict": "가장 큰 우려: 브리즈번 로어 에이스 발카니스 결장 — 팀 내 우려 요인 비중 100%",
+        "max_score": 70.0,
+        "updated_at": "2027-01-02 15:40"
+      }
     }
   ],
   "report": {
