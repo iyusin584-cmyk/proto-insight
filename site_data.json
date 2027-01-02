@@ -1834,7 +1834,7 @@
   ],
   "report": {
     "total": 10,
-    "pending": 10,
+    "pending": 11,
     "hits": 8,
     "hit_rate": 80.0,
     "avg_pick_prob": 67.7,
