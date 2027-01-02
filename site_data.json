@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-02 11:04",
+  "generated_at": "2027-01-02 11:05",
   "date": "2027-01-02",
   "matches": [
     {
@@ -109,7 +109,16 @@
           ]
         }
       ],
-      "flow": null,
+      "flow": [
+        {
+          "time": "2027-01-02 11:04",
+          "home_prob": 26.4
+        },
+        {
+          "time": "2027-01-02 11:05",
+          "home_prob": 26.4
+        }
+      ],
       "evidence": null,
       "grade": {
         "grade": "A",
@@ -428,6 +437,10 @@
         {
           "time": "2027-01-02 11:04",
           "home_prob": 49.2
+        },
+        {
+          "time": "2027-01-02 11:05",
+          "home_prob": 49.2
         }
       ],
       "evidence": {
@@ -602,7 +615,16 @@
           ]
         }
       ],
-      "flow": null,
+      "flow": [
+        {
+          "time": "2027-01-02 11:04",
+          "home_prob": 69.0
+        },
+        {
+          "time": "2027-01-02 11:05",
+          "home_prob": 69.0
+        }
+      ],
       "evidence": null,
       "grade": {
         "grade": "B",
@@ -744,7 +766,16 @@
           ]
         }
       ],
-      "flow": null,
+      "flow": [
+        {
+          "time": "2027-01-02 11:04",
+          "home_prob": 58.6
+        },
+        {
+          "time": "2027-01-02 11:05",
+          "home_prob": 58.6
+        }
+      ],
       "evidence": null,
       "grade": {
         "grade": "C",
@@ -886,7 +917,16 @@
           ]
         }
       ],
-      "flow": null,
+      "flow": [
+        {
+          "time": "2027-01-02 11:04",
+          "home_prob": 43.4
+        },
+        {
+          "time": "2027-01-02 11:05",
+          "home_prob": 43.4
+        }
+      ],
       "evidence": null,
       "grade": {
         "grade": "D",
@@ -1006,7 +1046,16 @@
           ]
         }
       ],
-      "flow": null,
+      "flow": [
+        {
+          "time": "2027-01-02 11:04",
+          "home_prob": 71.8
+        },
+        {
+          "time": "2027-01-02 11:05",
+          "home_prob": 71.8
+        }
+      ],
       "evidence": null,
       "grade": {
         "grade": "A",
@@ -1148,7 +1197,16 @@
           ]
         }
       ],
-      "flow": null,
+      "flow": [
+        {
+          "time": "2027-01-02 11:04",
+          "home_prob": 60.6
+        },
+        {
+          "time": "2027-01-02 11:05",
+          "home_prob": 60.6
+        }
+      ],
       "evidence": null,
       "grade": {
         "grade": "C",
@@ -1268,7 +1326,16 @@
           ]
         }
       ],
-      "flow": null,
+      "flow": [
+        {
+          "time": "2027-01-02 11:04",
+          "home_prob": 68.0
+        },
+        {
+          "time": "2027-01-02 11:05",
+          "home_prob": 68.0
+        }
+      ],
       "evidence": null,
       "grade": {
         "grade": "B",
@@ -1402,7 +1469,16 @@
           ]
         }
       ],
-      "flow": null,
+      "flow": [
+        {
+          "time": "2027-01-02 11:04",
+          "home_prob": 51.4
+        },
+        {
+          "time": "2027-01-02 11:05",
+          "home_prob": 51.4
+        }
+      ],
       "evidence": null,
       "grade": {
         "grade": "D",
