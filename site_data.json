@@ -113,15 +113,188 @@
       "evidence": null,
       "grade": {
         "grade": "A",
-        "score": 35.4,
+        "score": 34.6,
         "pick": "패",
         "pick_prob": 73.6,
         "reasons": [
           "최고 확률 73.6%"
         ]
       },
-      "players": null,
-      "risk": null
+      "players": {
+        "home": [
+          {
+            "name": "Lauri Markkanen",
+            "position": "PF",
+            "role": "득점 에이스",
+            "ace": true,
+            "importance": 3,
+            "status": "available",
+            "detail": "팀의 핵심 포워드로 선발 출전 중이다."
+          },
+          {
+            "name": "Jusuf Nurkic",
+            "position": "C",
+            "role": "주전 센터",
+            "ace": false,
+            "importance": 2,
+            "status": "available",
+            "detail": "주전 센터로 골밑을 지키고 있다."
+          },
+          {
+            "name": "Keyonte George",
+            "position": "PG",
+            "role": "주전 가드",
+            "ace": false,
+            "importance": 2,
+            "status": "available",
+            "detail": "백코트에서 경기를 조율한다."
+          },
+          {
+            "name": "Josh Green",
+            "position": "SG",
+            "role": "로테이션 자원",
+            "ace": false,
+            "importance": 1,
+            "status": "out",
+            "detail": "발목 부상으로 결장한다."
+          },
+          {
+            "name": "Darryn Peterson",
+            "position": "SG",
+            "role": "로테이션 자원",
+            "ace": false,
+            "importance": 1,
+            "status": "out",
+            "detail": "사타구니 부상으로 결장한다."
+          }
+        ],
+        "away": [
+          {
+            "name": "Jayson Tatum",
+            "position": "SF",
+            "role": "득점 에이스",
+            "ace": true,
+            "importance": 3,
+            "status": "available",
+            "detail": "보스턴의 핵심 공격 옵션으로 활약한다."
+          },
+          {
+            "name": "Payton Pritchard",
+            "position": "PG",
+            "role": "주전 가드",
+            "ace": false,
+            "importance": 2,
+            "status": "doubt",
+            "detail": "개인 사유로 출전이 불투명하다."
+          },
+          {
+            "name": "Neemias Queta",
+            "position": "C",
+            "role": "주전 센터",
+            "ace": false,
+            "importance": 2,
+            "status": "available",
+            "detail": "골밑 수비와 리바운드를 맡는다."
+          },
+          {
+            "name": "Sam Hauser",
+            "position": "PF",
+            "role": "주전 포워드",
+            "ace": false,
+            "importance": 2,
+            "status": "available",
+            "detail": "외곽 슈팅 능력을 제공한다."
+          },
+          {
+            "name": "Baylor Scheierman",
+            "position": "SG",
+            "role": "로테이션 자원",
+            "ace": false,
+            "importance": 1,
+            "status": "doubt",
+            "detail": "출전 불투명 명단에 올랐다."
+          }
+        ]
+      },
+      "risk": {
+        "home": {
+          "score": 22.6,
+          "level": "보통",
+          "ace": {
+            "name": "Lauri Markkanen",
+            "position": "PF",
+            "role": "득점 에이스",
+            "ace": true,
+            "importance": 3,
+            "status": "available",
+            "detail": "팀의 핵심 포워드로 선발 출전 중이다."
+          },
+          "concerns": [
+            {
+              "name": "Josh Green",
+              "position": "SG",
+              "role": "로테이션 자원",
+              "ace": false,
+              "importance": 1,
+              "status": "out",
+              "detail": "발목 부상으로 결장한다.",
+              "risk": 12.0,
+              "share": 50.0
+            },
+            {
+              "name": "Darryn Peterson",
+              "position": "SG",
+              "role": "로테이션 자원",
+              "ace": false,
+              "importance": 1,
+              "status": "out",
+              "detail": "사타구니 부상으로 결장한다.",
+              "risk": 12.0,
+              "share": 50.0
+            }
+          ]
+        },
+        "away": {
+          "score": 25.8,
+          "level": "보통",
+          "ace": {
+            "name": "Jayson Tatum",
+            "position": "SF",
+            "role": "득점 에이스",
+            "ace": true,
+            "importance": 3,
+            "status": "available",
+            "detail": "보스턴의 핵심 공격 옵션으로 활약한다."
+          },
+          "concerns": [
+            {
+              "name": "Payton Pritchard",
+              "position": "PG",
+              "role": "주전 가드",
+              "ace": false,
+              "importance": 2,
+              "status": "doubt",
+              "detail": "개인 사유로 출전이 불투명하다.",
+              "risk": 19.5,
+              "share": 71.4
+            },
+            {
+              "name": "Baylor Scheierman",
+              "position": "SG",
+              "role": "로테이션 자원",
+              "ace": false,
+              "importance": 1,
+              "status": "doubt",
+              "detail": "출전 불투명 명단에 올랐다.",
+              "risk": 7.8,
+              "share": 28.6
+            }
+          ]
+        },
+        "verdict": "확인된 부상 우려는 크지 않습니다",
+        "max_score": 25.8,
+        "updated_at": "2027-01-02 11:04"
+      }
     },
     {
       "id": "865",
@@ -257,14 +430,45 @@
           "home_prob": 49.2
         }
       ],
-      "evidence": null,
+      "evidence": {
+        "lines": [
+          "원정팀 최근 경기: 뉴캐슬 제츠는 멜버른 빅토리와의 맞대결에서 패한 기록이 있으며, 최근 승점 차이가 나는 등 상대적으로 열세인 면모를 보임.",
+          "홈팀 최근 경기: 웰링턴 피닉스는 최근 공격 지표에서 페널티 박스 안 터치와 기대 득점 등에서 우수한 수치를 기록하며 공격력이 앞서 있음.",
+          "종합: 웰링턴 피닉스가 우수한 공격 지표를 보이고 있어 뉴캐슬 제츠보다 유리합니다."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=clwdE5H22FU"
+        ],
+        "factors": [
+          {
+            "label": "원정팀 최근 경기",
+            "side": "home",
+            "strength": 2,
+            "delta_pp": 1.93
+          },
+          {
+            "label": "홈팀 최근 경기",
+            "side": "home",
+            "strength": 2,
+            "delta_pp": 1.91
+          }
+        ],
+        "adjusted_probs": [
+          53.0,
+          22.3,
+          24.6
+        ],
+        "total_pp": 3.84,
+        "updated_at": "2027-01-02 11:04"
+      },
       "grade": {
-        "grade": "D",
-        "score": -1.2,
+        "grade": "C",
+        "score": 12.1,
         "pick": "승",
-        "pick_prob": 49.2,
+        "pick_prob": 53.0,
         "reasons": [
-          "최고 확률 49.2%"
+          "최고 확률 53.0%",
+          "근거가 +3.8%p 뒷받침"
         ]
       },
       "players": null,
