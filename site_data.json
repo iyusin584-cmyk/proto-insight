@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01 22:28",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-02 11:04",
+  "date": "2027-01-02",
   "matches": [
     {
-      "id": "710",
-      "time": "2026-12-31 21:30",
-      "league": "KBL",
-      "home": "안양정관장 레드부스터스",
-      "away": "서울삼성 썬더스",
+      "id": "861",
+      "time": "2027-01-02 11:30",
+      "league": "NBA",
+      "home": "유타 재즈",
+      "away": "보스턴 셀틱스",
       "market": "농구 승패",
-      "deadline": "2026-12-31 21:30",
+      "deadline": "2027-01-02 11:30",
       "labels": [
         "승",
         "패"
       ],
       "odds": [
-        1.3,
-        2.82
+        3.37,
+        1.21
       ],
       "probs": [
-        68.4,
-        31.6
+        26.4,
+        73.6
       ],
       "payout_rate": 89.0,
       "prev_odds": [
@@ -32,39 +32,306 @@
       "odds_changed_at": null,
       "expected_score": {
         "kind": "points",
-        "home": 83.8070914856404,
-        "away": 77.93172486519734,
-        "display": "84 : 78",
+        "home": 108.47490355900665,
+        "away": 116.80280186149322,
+        "display": "108 : 117",
         "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 162점 · 점수 차 5.9점 (홈 우세)",
-        "basis": "핸디캡 -5.5 · 언더오버 161.5 기준"
+        "detail": "예상 총점 225점 · 점수 차 8.3점 (원정 우세)",
+        "basis": "핸디캡 +7.5 · 언더오버 225.5 기준"
       },
       "markets": [
         {
-          "id": "710",
+          "id": "861",
           "market": "농구 승패",
           "type": "일반 승패",
           "options": [
             {
               "label": "승",
-              "odds": 1.3,
+              "odds": 3.37,
               "line": null
             },
             {
               "label": "패",
-              "odds": 2.82,
+              "odds": 1.21,
               "line": null
             }
           ]
         },
         {
-          "id": "711",
+          "id": "862",
+          "market": "농구 핸디캡",
+          "type": "일반 소수핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.88,
+              "line": 7.5
+            },
+            {
+              "label": "패",
+              "odds": 1.69,
+              "line": -7.5
+            }
+          ]
+        },
+        {
+          "id": "863",
+          "market": "농구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.76,
+              "line": 225.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.8,
+              "line": 225.5
+            }
+          ]
+        },
+        {
+          "id": "864",
+          "market": "농구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": null,
+      "evidence": null,
+      "grade": {
+        "grade": "A",
+        "score": 35.4,
+        "pick": "패",
+        "pick_prob": 73.6,
+        "reasons": [
+          "최고 확률 73.6%"
+        ]
+      },
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "865",
+      "time": "2027-01-02 13:00",
+      "league": "호주 A리그",
+      "home": "웰링턴 피닉스",
+      "away": "뉴캐슬 제츠",
+      "market": "축구 승무패",
+      "deadline": "2027-01-02 13:00",
+      "labels": [
+        "승",
+        "무",
+        "패"
+      ],
+      "odds": [
+        1.79,
+        3.85,
+        3.15
+      ],
+      "probs": [
+        49.2,
+        22.9,
+        27.9
+      ],
+      "payout_rate": 88.0,
+      "prev_odds": [
+        1.86,
+        3.85,
+        2.95
+      ],
+      "prev_probs": [
+        47.3,
+        22.9,
+        29.8
+      ],
+      "odds_changed_at": "2027-01-02 08:03",
+      "expected_score": {
+        "kind": "soccer",
+        "home": 1.950000000000001,
+        "away": 1.4500000000000006,
+        "display": "2.0 : 1.5",
+        "label": "예상 득점 (포아송 역산)",
+        "detail": "가장 확률 높은 스코어 1:1 9% · 2:1 9% · 1:2 7%",
+        "basis": "승무패 확률 · 언더오버 3.5 기준"
+      },
+      "markets": [
+        {
+          "id": "865",
+          "market": "축구 승무패",
+          "type": "승무패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.79,
+              "line": null
+            },
+            {
+              "label": "무",
+              "odds": 3.85,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 3.15,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "866",
+          "market": "축구 핸디캡",
+          "type": "일반 정수핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 2.9,
+              "line": -1.0
+            },
+            {
+              "label": "무",
+              "odds": 4.0,
+              "line": 1.0
+            },
+            {
+              "label": "패",
+              "odds": 1.85,
+              "line": 1.0
+            }
+          ]
+        },
+        {
+          "id": "867",
+          "market": "축구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.75,
+              "line": 3.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.81,
+              "line": 3.5
+            }
+          ]
+        },
+        {
+          "id": "868",
+          "market": "축구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": [
+        {
+          "time": "2027-01-02 08:03",
+          "home_prob": 47.3
+        },
+        {
+          "time": "2027-01-02 11:04",
+          "home_prob": 49.2
+        }
+      ],
+      "evidence": null,
+      "grade": {
+        "grade": "D",
+        "score": -1.2,
+        "pick": "승",
+        "pick_prob": 49.2,
+        "reasons": [
+          "최고 확률 49.2%"
+        ]
+      },
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "869",
+      "time": "2027-01-02 14:00",
+      "league": "KBL",
+      "home": "고양소노 스카이거너스",
+      "away": "부산KCC 이지스",
+      "market": "농구 승패",
+      "deadline": "2027-01-02 14:00",
+      "labels": [
+        "승",
+        "패"
+      ],
+      "odds": [
+        1.29,
+        2.87
+      ],
+      "probs": [
+        69.0,
+        31.0
+      ],
+      "payout_rate": 89.0,
+      "prev_odds": [
+        null,
+        null
+      ],
+      "prev_probs": null,
+      "odds_changed_at": null,
+      "expected_score": {
+        "kind": "points",
+        "home": 89.71285430805835,
+        "away": 83.61611194673867,
+        "display": "90 : 84",
+        "label": "예상 스코어 (시장 역산)",
+        "detail": "예상 총점 173점 · 점수 차 6.1점 (홈 우세)",
+        "basis": "핸디캡 -6.5 · 언더오버 173.5 기준"
+      },
+      "markets": [
+        {
+          "id": "869",
+          "market": "농구 승패",
+          "type": "일반 승패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.29,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 2.87,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "870",
           "market": "농구 승5패",
           "type": "승N패",
           "options": [
             {
               "label": "승",
-              "odds": 1.72,
+              "odds": 1.7,
               "line": null
             },
             {
@@ -74,47 +341,47 @@
             },
             {
               "label": "패",
-              "odds": 4.9,
+              "odds": 5.1,
               "line": null
             }
           ]
         },
         {
-          "id": "712",
+          "id": "871",
           "market": "농구 핸디캡",
           "type": "일반 소수핸디캡",
           "options": [
             {
               "label": "승",
-              "odds": 1.72,
-              "line": -5.5
+              "odds": 1.84,
+              "line": -6.5
             },
             {
               "label": "패",
-              "odds": 1.84,
-              "line": 5.5
+              "odds": 1.72,
+              "line": 6.5
             }
           ]
         },
         {
-          "id": "713",
+          "id": "872",
           "market": "농구 언더오버",
           "type": "일반 언더오버",
           "options": [
             {
               "label": "언더",
-              "odds": 1.81,
-              "line": 161.5
+              "odds": 1.76,
+              "line": 173.5
             },
             {
               "label": "오버",
-              "odds": 1.75,
-              "line": 161.5
+              "odds": 1.8,
+              "line": 173.5
             }
           ]
         },
         {
-          "id": "714",
+          "id": "873",
           "market": "농구 SUM",
           "type": "일반 홀짝",
           "options": [
@@ -131,48 +398,39 @@
           ]
         }
       ],
-      "flow": [
-        {
-          "time": "2026-12-31 19:24",
-          "home_prob": 68.4
-        },
-        {
-          "time": "2027-01-01 22:28",
-          "home_prob": 68.4
-        }
-      ],
+      "flow": null,
       "evidence": null,
       "grade": {
         "grade": "B",
-        "score": 27.6,
+        "score": 28.5,
         "pick": "승",
-        "pick_prob": 68.4,
+        "pick_prob": 69.0,
         "reasons": [
-          "최고 확률 68.4%"
+          "최고 확률 69.0%"
         ]
       },
       "players": null,
       "risk": null
     },
     {
-      "id": "715",
-      "time": "2027-01-01 03:00",
-      "league": "NBA",
-      "home": "샬럿 호네츠",
-      "away": "샌안토니오 스퍼스",
+      "id": "874",
+      "time": "2027-01-02 14:00",
+      "league": "KBL",
+      "home": "대구한국가스공사 페가수스",
+      "away": "수원KT 소닉붐",
       "market": "농구 승패",
-      "deadline": "2026-12-31 23:00",
+      "deadline": "2027-01-02 14:00",
       "labels": [
         "승",
         "패"
       ],
       "odds": [
-        3.82,
-        1.16
+        1.52,
+        2.15
       ],
       "probs": [
-        23.3,
-        76.7
+        58.6,
+        41.4
       ],
       "payout_rate": 89.0,
       "prev_odds": [
@@ -183,67 +441,89 @@
       "odds_changed_at": null,
       "expected_score": {
         "kind": "points",
-        "home": 100.5110634051139,
-        "away": 109.09219504261583,
-        "display": "101 : 109",
+        "home": 85.79530784233941,
+        "away": 82.62164180709993,
+        "display": "86 : 83",
         "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 210점 · 점수 차 8.6점 (원정 우세)",
-        "basis": "핸디캡 +8.5 · 언더오버 209.5 기준"
+        "detail": "예상 총점 168점 · 점수 차 3.2점 (홈 우세)",
+        "basis": "핸디캡 -3.5 · 언더오버 168.5 기준"
       },
       "markets": [
         {
-          "id": "715",
+          "id": "874",
           "market": "농구 승패",
           "type": "일반 승패",
           "options": [
             {
               "label": "승",
-              "odds": 3.82,
+              "odds": 1.52,
               "line": null
             },
             {
               "label": "패",
-              "odds": 1.16,
+              "odds": 2.15,
               "line": null
             }
           ]
         },
         {
-          "id": "716",
+          "id": "875",
+          "market": "농구 승5패",
+          "type": "승N패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 2.12,
+              "line": null
+            },
+            {
+              "label": "5",
+              "odds": 2.7,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 3.4,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "876",
           "market": "농구 핸디캡",
           "type": "일반 소수핸디캡",
           "options": [
             {
               "label": "승",
-              "odds": 1.79,
-              "line": 8.5
+              "odds": 1.83,
+              "line": -3.5
             },
             {
               "label": "패",
+              "odds": 1.73,
+              "line": 3.5
+            }
+          ]
+        },
+        {
+          "id": "877",
+          "market": "농구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
               "odds": 1.77,
-              "line": -8.5
-            }
-          ]
-        },
-        {
-          "id": "717",
-          "market": "농구 언더오버",
-          "type": "일반 언더오버",
-          "options": [
+              "line": 168.5
+            },
             {
-              "label": "언더",
+              "label": "오버",
               "odds": 1.79,
-              "line": 209.5
-            },
-            {
-              "label": "오버",
-              "odds": 1.77,
-              "line": 209.5
+              "line": 168.5
             }
           ]
         },
         {
-          "id": "718",
+          "id": "878",
           "market": "농구 SUM",
           "type": "일반 홀짝",
           "options": [
@@ -260,751 +540,39 @@
           ]
         }
       ],
-      "flow": [
-        {
-          "time": "2026-12-31 19:24",
-          "home_prob": 23.3
-        },
-        {
-          "time": "2027-01-01 22:28",
-          "home_prob": 23.3
-        }
-      ],
-      "evidence": null,
-      "grade": {
-        "grade": "A",
-        "score": 40.1,
-        "pick": "패",
-        "pick_prob": 76.7,
-        "reasons": [
-          "최고 확률 76.7%"
-        ]
-      },
-      "players": null,
-      "risk": null
-    },
-    {
-      "id": "719",
-      "time": "2027-01-01 05:00",
-      "league": "NBA",
-      "home": "애틀랜타 호크스",
-      "away": "밀워키 벅스",
-      "market": "농구 승패",
-      "deadline": "2026-12-31 23:00",
-      "labels": [
-        "승",
-        "패"
-      ],
-      "odds": [
-        1.13,
-        4.19
-      ],
-      "probs": [
-        78.8,
-        21.2
-      ],
-      "payout_rate": 89.0,
-      "prev_odds": [
-        null,
-        null
-      ],
-      "prev_probs": null,
-      "odds_changed_at": null,
-      "expected_score": {
-        "kind": "points",
-        "home": 119.16894593240377,
-        "away": 109.66894593240377,
-        "display": "119 : 110",
-        "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 229점 · 점수 차 9.5점 (홈 우세)",
-        "basis": "핸디캡 -9.5 · 언더오버 228.5 기준"
-      },
-      "markets": [
-        {
-          "id": "719",
-          "market": "농구 승패",
-          "type": "일반 승패",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.13,
-              "line": null
-            },
-            {
-              "label": "패",
-              "odds": 4.19,
-              "line": null
-            }
-          ]
-        },
-        {
-          "id": "720",
-          "market": "농구 핸디캡",
-          "type": "일반 소수핸디캡",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.78,
-              "line": -9.5
-            },
-            {
-              "label": "패",
-              "odds": 1.78,
-              "line": 9.5
-            }
-          ]
-        },
-        {
-          "id": "721",
-          "market": "농구 언더오버",
-          "type": "일반 언더오버",
-          "options": [
-            {
-              "label": "언더",
-              "odds": 1.81,
-              "line": 228.5
-            },
-            {
-              "label": "오버",
-              "odds": 1.75,
-              "line": 228.5
-            }
-          ]
-        },
-        {
-          "id": "722",
-          "market": "농구 SUM",
-          "type": "일반 홀짝",
-          "options": [
-            {
-              "label": "홀",
-              "odds": 1.8,
-              "line": null
-            },
-            {
-              "label": "짝",
-              "odds": 1.8,
-              "line": null
-            }
-          ]
-        }
-      ],
-      "flow": [
-        {
-          "time": "2026-12-31 19:24",
-          "home_prob": 78.8
-        },
-        {
-          "time": "2027-01-01 22:28",
-          "home_prob": 78.8
-        }
-      ],
-      "evidence": null,
-      "grade": {
-        "grade": "A",
-        "score": 43.2,
-        "pick": "승",
-        "pick_prob": 78.8,
-        "reasons": [
-          "최고 확률 78.8%"
-        ]
-      },
-      "players": null,
-      "risk": null
-    },
-    {
-      "id": "723",
-      "time": "2027-01-01 05:00",
-      "league": "NBA",
-      "home": "클리블랜드 캐벌리어스",
-      "away": "LA 클리퍼스",
-      "market": "농구 승패",
-      "deadline": "2026-12-31 23:00",
-      "labels": [
-        "승",
-        "패"
-      ],
-      "odds": [
-        1.07,
-        5.29
-      ],
-      "probs": [
-        83.2,
-        16.8
-      ],
-      "payout_rate": 89.0,
-      "prev_odds": [
-        null,
-        null
-      ],
-      "prev_probs": null,
-      "odds_changed_at": null,
-      "expected_score": {
-        "kind": "points",
-        "home": 120.33031469808898,
-        "away": 108.83031469808898,
-        "display": "120 : 109",
-        "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 229점 · 점수 차 11.5점 (홈 우세)",
-        "basis": "핸디캡 -11.5 · 언더오버 229.5 기준"
-      },
-      "markets": [
-        {
-          "id": "723",
-          "market": "농구 승패",
-          "type": "일반 승패",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.07,
-              "line": null
-            },
-            {
-              "label": "패",
-              "odds": 5.29,
-              "line": null
-            }
-          ]
-        },
-        {
-          "id": "724",
-          "market": "농구 핸디캡",
-          "type": "일반 소수핸디캡",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.78,
-              "line": -11.5
-            },
-            {
-              "label": "패",
-              "odds": 1.78,
-              "line": 11.5
-            }
-          ]
-        },
-        {
-          "id": "725",
-          "market": "농구 언더오버",
-          "type": "일반 언더오버",
-          "options": [
-            {
-              "label": "언더",
-              "odds": 1.75,
-              "line": 229.5
-            },
-            {
-              "label": "오버",
-              "odds": 1.81,
-              "line": 229.5
-            }
-          ]
-        },
-        {
-          "id": "726",
-          "market": "농구 SUM",
-          "type": "일반 홀짝",
-          "options": [
-            {
-              "label": "홀",
-              "odds": 1.8,
-              "line": null
-            },
-            {
-              "label": "짝",
-              "odds": 1.8,
-              "line": null
-            }
-          ]
-        }
-      ],
-      "flow": [
-        {
-          "time": "2026-12-31 19:24",
-          "home_prob": 83.2
-        },
-        {
-          "time": "2027-01-01 22:28",
-          "home_prob": 83.2
-        }
-      ],
-      "evidence": null,
-      "grade": {
-        "grade": "A",
-        "score": 49.8,
-        "pick": "승",
-        "pick_prob": 83.2,
-        "reasons": [
-          "최고 확률 83.2%"
-        ]
-      },
-      "players": {
-        "home": [
-          {
-            "name": "도노반 미첼",
-            "position": "가드",
-            "role": "득점 에이스",
-            "ace": true,
-            "importance": 3,
-            "status": "unknown",
-            "detail": "팀의 핵심 주전 가드로 활약 중이다."
-          },
-          {
-            "name": "제임스 하든",
-            "position": "가드",
-            "role": "베테랑 주전 가드",
-            "ace": false,
-            "importance": 2,
-            "status": "unknown",
-            "detail": "주전 가드로 코트를 이끌고 있다."
-          },
-          {
-            "name": "페이튼 왓슨",
-            "position": "포워드",
-            "role": "주전 포워드",
-            "ace": false,
-            "importance": 2,
-            "status": "unknown",
-            "detail": "주전 라인업에 포함되어 있다."
-          },
-          {
-            "name": "에반 모블리",
-            "position": "빅맨",
-            "role": "주전 빅맨",
-            "ace": false,
-            "importance": 2,
-            "status": "available",
-            "detail": "발가락 부상에서 최근 복귀했다."
-          },
-          {
-            "name": "재럿 앨런",
-            "position": "센터",
-            "role": "주전 센터",
-            "ace": false,
-            "importance": 2,
-            "status": "unknown",
-            "detail": "골밑을 지키는 주전 센터이다."
-          }
-        ],
-        "away": []
-      },
-      "risk": {
-        "home": {
-          "score": 22.0,
-          "level": "보통",
-          "ace": {
-            "name": "도노반 미첼",
-            "position": "가드",
-            "role": "득점 에이스",
-            "ace": true,
-            "importance": 3,
-            "status": "unknown",
-            "detail": "팀의 핵심 주전 가드로 활약 중이다."
-          },
-          "concerns": [
-            {
-              "name": "도노반 미첼",
-              "position": "가드",
-              "role": "득점 에이스",
-              "ace": true,
-              "importance": 3,
-              "status": "unknown",
-              "detail": "팀의 핵심 주전 가드로 활약 중이다.",
-              "risk": 10.5,
-              "share": 43.8
-            },
-            {
-              "name": "제임스 하든",
-              "position": "가드",
-              "role": "베테랑 주전 가드",
-              "ace": false,
-              "importance": 2,
-              "status": "unknown",
-              "detail": "주전 가드로 코트를 이끌고 있다.",
-              "risk": 4.5,
-              "share": 18.8
-            },
-            {
-              "name": "페이튼 왓슨",
-              "position": "포워드",
-              "role": "주전 포워드",
-              "ace": false,
-              "importance": 2,
-              "status": "unknown",
-              "detail": "주전 라인업에 포함되어 있다.",
-              "risk": 4.5,
-              "share": 18.8
-            },
-            {
-              "name": "재럿 앨런",
-              "position": "센터",
-              "role": "주전 센터",
-              "ace": false,
-              "importance": 2,
-              "status": "unknown",
-              "detail": "골밑을 지키는 주전 센터이다.",
-              "risk": 4.5,
-              "share": 18.8
-            }
-          ]
-        },
-        "away": {
-          "score": null,
-          "level": "자료 부족",
-          "ace": null,
-          "concerns": []
-        },
-        "verdict": "확인된 부상 우려는 크지 않습니다",
-        "max_score": 22.0,
-        "updated_at": "2026-12-31 19:27"
-      }
-    },
-    {
-      "id": "727",
-      "time": "2027-01-01 05:00",
-      "league": "NBA",
-      "home": "인디애나 페이서스",
-      "away": "올랜도 매직",
-      "market": "농구 승패",
-      "deadline": "2026-12-31 23:00",
-      "labels": [
-        "승",
-        "패"
-      ],
-      "odds": [
-        1.55,
-        2.09
-      ],
-      "probs": [
-        57.4,
-        42.6
-      ],
-      "payout_rate": 89.0,
-      "prev_odds": [
-        null,
-        null
-      ],
-      "prev_probs": null,
-      "odds_changed_at": null,
-      "expected_score": {
-        "kind": "points",
-        "home": 110.62693390076039,
-        "away": 107.87306609923961,
-        "display": "111 : 108",
-        "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 218점 · 점수 차 2.8점 (홈 우세)",
-        "basis": "핸디캡 -2.5 · 언더오버 218.5 기준"
-      },
-      "markets": [
-        {
-          "id": "727",
-          "market": "농구 승패",
-          "type": "일반 승패",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.55,
-              "line": null
-            },
-            {
-              "label": "패",
-              "odds": 2.09,
-              "line": null
-            }
-          ]
-        },
-        {
-          "id": "728",
-          "market": "농구 핸디캡",
-          "type": "일반 소수핸디캡",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.75,
-              "line": -2.5
-            },
-            {
-              "label": "패",
-              "odds": 1.81,
-              "line": 2.5
-            }
-          ]
-        },
-        {
-          "id": "729",
-          "market": "농구 언더오버",
-          "type": "일반 언더오버",
-          "options": [
-            {
-              "label": "언더",
-              "odds": 1.78,
-              "line": 218.5
-            },
-            {
-              "label": "오버",
-              "odds": 1.78,
-              "line": 218.5
-            }
-          ]
-        },
-        {
-          "id": "730",
-          "market": "농구 SUM",
-          "type": "일반 홀짝",
-          "options": [
-            {
-              "label": "홀",
-              "odds": 1.8,
-              "line": null
-            },
-            {
-              "label": "짝",
-              "odds": 1.8,
-              "line": null
-            }
-          ]
-        }
-      ],
-      "flow": [
-        {
-          "time": "2026-12-31 19:24",
-          "home_prob": 57.4
-        },
-        {
-          "time": "2027-01-01 22:28",
-          "home_prob": 57.4
-        }
-      ],
+      "flow": null,
       "evidence": null,
       "grade": {
         "grade": "C",
-        "score": 11.1,
+        "score": 12.9,
         "pick": "승",
-        "pick_prob": 57.4,
+        "pick_prob": 58.6,
         "reasons": [
-          "최고 확률 57.4%"
-        ]
-      },
-      "players": {
-        "home": [
-          {
-            "name": "파스칼 시아캄",
-            "position": "포워드",
-            "role": "팀 승리를 견인한 핵심 선수",
-            "ace": true,
-            "importance": 3,
-            "status": "available",
-            "detail": "맹활약하며 팀 승리를 이끔"
-          },
-          {
-            "name": "타이리스 할리버튼",
-            "position": "가드",
-            "role": "주전 가드",
-            "ace": false,
-            "importance": 2,
-            "status": "available",
-            "detail": "햄스트링 부상 털고 복귀전 치름"
-          }
-        ],
-        "away": []
-      },
-      "risk": {
-        "home": {
-          "score": 0.0,
-          "level": "낮음",
-          "ace": {
-            "name": "파스칼 시아캄",
-            "position": "포워드",
-            "role": "팀 승리를 견인한 핵심 선수",
-            "ace": true,
-            "importance": 3,
-            "status": "available",
-            "detail": "맹활약하며 팀 승리를 이끔"
-          },
-          "concerns": []
-        },
-        "away": {
-          "score": null,
-          "level": "자료 부족",
-          "ace": null,
-          "concerns": []
-        },
-        "verdict": "확인된 부상 우려는 크지 않습니다",
-        "max_score": 0.0,
-        "updated_at": "2026-12-31 19:27"
-      }
-    },
-    {
-      "id": "731",
-      "time": "2027-01-01 06:00",
-      "league": "NBA",
-      "home": "미네소타 팀버울브스",
-      "away": "덴버 너게츠",
-      "market": "농구 승패",
-      "deadline": "2026-12-31 23:00",
-      "labels": [
-        "승",
-        "패"
-      ],
-      "odds": [
-        1.92,
-        1.66
-      ],
-      "probs": [
-        46.4,
-        53.6
-      ],
-      "payout_rate": 89.0,
-      "prev_odds": [
-        null,
-        null
-      ],
-      "prev_probs": null,
-      "odds_changed_at": null,
-      "expected_score": {
-        "kind": "points",
-        "home": 113.9232338622652,
-        "away": 115.68988219383967,
-        "display": "114 : 116",
-        "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 230점 · 점수 차 1.8점 (원정 우세)",
-        "basis": "핸디캡 +1.5 · 언더오버 229.5 기준"
-      },
-      "markets": [
-        {
-          "id": "731",
-          "market": "농구 승패",
-          "type": "일반 승패",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.92,
-              "line": null
-            },
-            {
-              "label": "패",
-              "odds": 1.66,
-              "line": null
-            }
-          ]
-        },
-        {
-          "id": "732",
-          "market": "농구 핸디캡",
-          "type": "일반 소수핸디캡",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.81,
-              "line": 1.5
-            },
-            {
-              "label": "패",
-              "odds": 1.75,
-              "line": -1.5
-            }
-          ]
-        },
-        {
-          "id": "733",
-          "market": "농구 언더오버",
-          "type": "일반 언더오버",
-          "options": [
-            {
-              "label": "언더",
-              "odds": 1.79,
-              "line": 229.5
-            },
-            {
-              "label": "오버",
-              "odds": 1.77,
-              "line": 229.5
-            }
-          ]
-        },
-        {
-          "id": "734",
-          "market": "농구 SUM",
-          "type": "일반 홀짝",
-          "options": [
-            {
-              "label": "홀",
-              "odds": 1.8,
-              "line": null
-            },
-            {
-              "label": "짝",
-              "odds": 1.8,
-              "line": null
-            }
-          ]
-        }
-      ],
-      "flow": [
-        {
-          "time": "2026-12-31 19:24",
-          "home_prob": 46.4
-        },
-        {
-          "time": "2027-01-01 22:28",
-          "home_prob": 46.4
-        }
-      ],
-      "evidence": {
-        "lines": [
-          "부상·결장: 미네소타의 앤서니 에드워즈가 최근 부상으로 결장 중임",
-          "종합: 미네소타의 핵심 선수인 앤서니 에드워즈의 부상 공백으로 인해 덴버가 경기 운영 측면에서 다소 유리할 것으로 판단됩니다."
-        ],
-        "sources": [
-          "https://sports.donga.com/sports/article/all/20261215/135206369/1"
-        ],
-        "factors": [
-          {
-            "label": "부상·결장",
-            "side": "away",
-            "strength": 2,
-            "delta_pp": -2.48
-          }
-        ],
-        "adjusted_probs": [
-          43.9,
-          56.1
-        ],
-        "total_pp": -2.48,
-        "updated_at": "2026-12-31 19:27"
-      },
-      "grade": {
-        "grade": "C",
-        "score": 14.2,
-        "pick": "패",
-        "pick_prob": 56.1,
-        "reasons": [
-          "최고 확률 56.1%",
-          "근거가 +2.5%p 뒷받침"
+          "최고 확률 58.6%"
         ]
       },
       "players": null,
       "risk": null
     },
     {
-      "id": "735",
-      "time": "2027-01-01 08:00",
-      "league": "NBA",
-      "home": "새크라멘토 킹스",
-      "away": "브루클린 네츠",
+      "id": "879",
+      "time": "2027-01-02 14:00",
+      "league": "WKBL",
+      "home": "삼성생명 블루밍스",
+      "away": "BNK 썸",
       "market": "농구 승패",
-      "deadline": "2026-12-31 23:00",
+      "deadline": "2027-01-02 14:00",
       "labels": [
         "승",
         "패"
       ],
       "odds": [
-        2.38,
-        1.42
+        2.05,
+        1.57
       ],
       "probs": [
-        37.4,
-        62.6
+        43.4,
+        56.6
       ],
       "payout_rate": 88.9,
       "prev_odds": [
@@ -1015,371 +583,89 @@
       "odds_changed_at": null,
       "expected_score": {
         "kind": "points",
-        "home": 110.75405783725712,
-        "away": 115.07939781050702,
-        "display": "111 : 115",
+        "home": 66.80054037400632,
+        "away": 69.56489993596367,
+        "display": "67 : 70",
         "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 226점 · 점수 차 4.3점 (원정 우세)",
-        "basis": "핸디캡 +4.5 · 언더오버 225.5 기준"
+        "detail": "예상 총점 136점 · 점수 차 2.8점 (원정 우세)",
+        "basis": "핸디캡 +2.5 · 언더오버 136.5 기준"
       },
       "markets": [
         {
-          "id": "735",
+          "id": "879",
           "market": "농구 승패",
           "type": "일반 승패",
           "options": [
             {
               "label": "승",
-              "odds": 2.38,
-              "line": null
-            },
-            {
-              "label": "패",
-              "odds": 1.42,
-              "line": null
-            }
-          ]
-        },
-        {
-          "id": "736",
-          "market": "농구 핸디캡",
-          "type": "일반 소수핸디캡",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.76,
-              "line": 4.5
-            },
-            {
-              "label": "패",
-              "odds": 1.8,
-              "line": -4.5
-            }
-          ]
-        },
-        {
-          "id": "737",
-          "market": "농구 언더오버",
-          "type": "일반 언더오버",
-          "options": [
-            {
-              "label": "언더",
-              "odds": 1.81,
-              "line": 225.5
-            },
-            {
-              "label": "오버",
-              "odds": 1.75,
-              "line": 225.5
-            }
-          ]
-        },
-        {
-          "id": "738",
-          "market": "농구 SUM",
-          "type": "일반 홀짝",
-          "options": [
-            {
-              "label": "홀",
-              "odds": 1.8,
-              "line": null
-            },
-            {
-              "label": "짝",
-              "odds": 1.8,
-              "line": null
-            }
-          ]
-        }
-      ],
-      "flow": [
-        {
-          "time": "2026-12-31 19:24",
-          "home_prob": 37.4
-        },
-        {
-          "time": "2027-01-01 22:28",
-          "home_prob": 37.4
-        }
-      ],
-      "evidence": {
-        "lines": [
-          "원정팀 최근 경기: 브루클린은 닉스전에서 4쿼터 부진과 높은 턴오버로 패하며 흐름이 좋지 않음",
-          "종합: 브루클린이 최근 경기에서 4쿼터 부진과 턴오버로 패배를 기록하며 전력상 불안정한 모습을 보였습니다."
-        ],
-        "sources": [
-          "https://m.dongqiudi.com/ko/news/535832"
-        ],
-        "factors": [
-          {
-            "label": "원정팀 최근 경기",
-            "side": "home",
-            "strength": 2,
-            "delta_pp": 2.37
-          }
-        ],
-        "adjusted_probs": [
-          39.8,
-          60.2
-        ],
-        "total_pp": 2.37,
-        "updated_at": "2026-12-31 19:27"
-      },
-      "grade": {
-        "grade": "C",
-        "score": 10.5,
-        "pick": "패",
-        "pick_prob": 60.2,
-        "reasons": [
-          "최고 확률 60.2%",
-          "근거가 -2.4%p 반대"
-        ]
-      },
-      "players": null,
-      "risk": null
-    },
-    {
-      "id": "739",
-      "time": "2027-01-01 10:00",
-      "league": "NBA",
-      "home": "뉴올리언스 펠리컨스",
-      "away": "LA 레이커스",
-      "market": "농구 승패",
-      "deadline": "2026-12-31 23:00",
-      "labels": [
-        "승",
-        "패"
-      ],
-      "odds": [
-        5.84,
-        1.05
-      ],
-      "probs": [
-        15.2,
-        84.8
-      ],
-      "payout_rate": 89.0,
-      "prev_odds": [
-        null,
-        null
-      ],
-      "prev_probs": null,
-      "odds_changed_at": null,
-      "expected_score": {
-        "kind": "points",
-        "home": 107.56409352018328,
-        "away": 119.7116403297667,
-        "display": "108 : 120",
-        "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 227점 · 점수 차 12.1점 (원정 우세)",
-        "basis": "핸디캡 +12.5 · 언더오버 227.5 기준"
-      },
-      "markets": [
-        {
-          "id": "739",
-          "market": "농구 승패",
-          "type": "일반 승패",
-          "options": [
-            {
-              "label": "승",
-              "odds": 5.84,
-              "line": null
-            },
-            {
-              "label": "패",
-              "odds": 1.05,
-              "line": null
-            }
-          ]
-        },
-        {
-          "id": "740",
-          "market": "농구 핸디캡",
-          "type": "일반 소수핸디캡",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.74,
-              "line": 12.5
-            },
-            {
-              "label": "패",
-              "odds": 1.82,
-              "line": -12.5
-            }
-          ]
-        },
-        {
-          "id": "741",
-          "market": "농구 언더오버",
-          "type": "일반 언더오버",
-          "options": [
-            {
-              "label": "언더",
-              "odds": 1.76,
-              "line": 227.5
-            },
-            {
-              "label": "오버",
-              "odds": 1.8,
-              "line": 227.5
-            }
-          ]
-        },
-        {
-          "id": "742",
-          "market": "농구 SUM",
-          "type": "일반 홀짝",
-          "options": [
-            {
-              "label": "홀",
-              "odds": 1.8,
-              "line": null
-            },
-            {
-              "label": "짝",
-              "odds": 1.8,
-              "line": null
-            }
-          ]
-        }
-      ],
-      "flow": [
-        {
-          "time": "2026-12-31 19:24",
-          "home_prob": 15.2
-        },
-        {
-          "time": "2027-01-01 22:28",
-          "home_prob": 15.2
-        }
-      ],
-      "evidence": {
-        "lines": [
-          "원정팀 최근 경기: LA 레이커스는 최근 5경기 4승 1패를 기록하며 좋은 흐름을 보이고 있다.",
-          "종합: LA 레이커스가 최근 안정적인 상승세를 보이며 유리하다."
-        ],
-        "sources": [
-          "https://www.youtube.com/watch?v=G72eD12c3sk"
-        ],
-        "factors": [
-          {
-            "label": "원정팀 최근 경기",
-            "side": "away",
-            "strength": 2,
-            "delta_pp": -1.24
-          }
-        ],
-        "adjusted_probs": [
-          14.0,
-          86.0
-        ],
-        "total_pp": -1.24,
-        "updated_at": "2026-12-31 19:27"
-      },
-      "grade": {
-        "grade": "A",
-        "score": 56.4,
-        "pick": "패",
-        "pick_prob": 86.0,
-        "reasons": [
-          "최고 확률 86.0%",
-          "근거가 +1.2%p 뒷받침"
-        ]
-      },
-      "players": null,
-      "risk": null
-    },
-    {
-      "id": "743",
-      "time": "2027-01-01 10:00",
-      "league": "NBA",
-      "home": "오클라호마시티 썬더",
-      "away": "마이애미 히트",
-      "market": "농구 승패",
-      "deadline": "2026-12-31 23:00",
-      "labels": [
-        "승",
-        "패"
-      ],
-      "odds": [
-        1.57,
-        2.05
-      ],
-      "probs": [
-        56.6,
-        43.4
-      ],
-      "payout_rate": 88.9,
-      "prev_odds": [
-        null,
-        null
-      ],
-      "prev_probs": null,
-      "odds_changed_at": null,
-      "expected_score": {
-        "kind": "points",
-        "home": 116.5,
-        "away": 114.0,
-        "display": "116 : 114",
-        "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 230점 · 점수 차 2.5점 (홈 우세)",
-        "basis": "핸디캡 -2.5 · 언더오버 230.5 기준"
-      },
-      "markets": [
-        {
-          "id": "743",
-          "market": "농구 승패",
-          "type": "일반 승패",
-          "options": [
-            {
-              "label": "승",
-              "odds": 1.57,
-              "line": null
-            },
-            {
-              "label": "패",
               "odds": 2.05,
               "line": null
+            },
+            {
+              "label": "패",
+              "odds": 1.57,
+              "line": null
             }
           ]
         },
         {
-          "id": "744",
+          "id": "880",
+          "market": "농구 승5패",
+          "type": "승N패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 3.45,
+              "line": null
+            },
+            {
+              "label": "5",
+              "odds": 2.6,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 2.16,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "881",
           "market": "농구 핸디캡",
           "type": "일반 소수핸디캡",
           "options": [
             {
               "label": "승",
-              "odds": 1.78,
-              "line": -2.5
+              "odds": 1.83,
+              "line": 2.5
             },
             {
               "label": "패",
-              "odds": 1.78,
-              "line": 2.5
+              "odds": 1.73,
+              "line": -2.5
             }
           ]
         },
         {
-          "id": "745",
+          "id": "882",
           "market": "농구 언더오버",
           "type": "일반 언더오버",
           "options": [
             {
               "label": "언더",
-              "odds": 1.78,
-              "line": 230.5
+              "odds": 1.76,
+              "line": 136.5
             },
             {
               "label": "오버",
-              "odds": 1.78,
-              "line": 230.5
+              "odds": 1.8,
+              "line": 136.5
             }
           ]
         },
         {
-          "id": "746",
+          "id": "883",
           "market": "농구 SUM",
           "type": "일반 홀짝",
           "options": [
@@ -1396,114 +682,159 @@
           ]
         }
       ],
-      "flow": [
-        {
-          "time": "2026-12-31 19:24",
-          "home_prob": 56.6
-        },
-        {
-          "time": "2027-01-01 22:28",
-          "home_prob": 56.6
-        }
-      ],
-      "evidence": {
-        "lines": [
-          "원정팀 최근 경기: 마이애미 히트는 야니스 아데토쿤보의 활약에 힘입어 뉴욕 닉스를 104-98로 꺾었다.",
-          "홈팀 최근 경기: 오클라호마시티 썬더는 샤이 길저스알렉산더의 32득점 활약으로 토론토 랩터스를 116-110으로 역전승했다.",
-          "종합: 오클라호마시티와 마이애미 모두 직전 경기에서 승리를 거두며 좋은 흐름을 보이고 있다."
-        ],
-        "sources": [
-          "https://sports.donga.com/sports/article/all/20261215/135206369/1"
-        ],
-        "factors": [
-          {
-            "label": "원정팀 최근 경기",
-            "side": "away",
-            "strength": 2,
-            "delta_pp": -2.47
-          },
-          {
-            "label": "홈팀 최근 경기",
-            "side": "home",
-            "strength": 2,
-            "delta_pp": 2.47
-          }
-        ],
-        "adjusted_probs": [
-          56.6,
-          43.4
-        ],
-        "total_pp": 0.0,
-        "updated_at": "2026-12-31 19:27"
-      },
+      "flow": null,
+      "evidence": null,
       "grade": {
         "grade": "D",
         "score": 9.9,
-        "pick": "승",
+        "pick": "패",
         "pick_prob": 56.6,
         "reasons": [
           "최고 확률 56.6%"
         ]
       },
-      "players": {
-        "home": [
-          {
-            "name": "Shai Gilgeous-Alexander",
-            "position": "가드",
-            "role": "득점 에이스",
-            "ace": true,
-            "importance": 3,
-            "status": "available",
-            "detail": "팀을 이끄는 핵심 에이스로 선발 출전한다."
-          }
-        ],
-        "away": []
-      },
-      "risk": {
-        "home": {
-          "score": 0.0,
-          "level": "낮음",
-          "ace": {
-            "name": "Shai Gilgeous-Alexander",
-            "position": "가드",
-            "role": "득점 에이스",
-            "ace": true,
-            "importance": 3,
-            "status": "available",
-            "detail": "팀을 이끄는 핵심 에이스로 선발 출전한다."
-          },
-          "concerns": []
-        },
-        "away": {
-          "score": null,
-          "level": "자료 부족",
-          "ace": null,
-          "concerns": []
-        },
-        "verdict": "확인된 부상 우려는 크지 않습니다",
-        "max_score": 0.0,
-        "updated_at": "2026-12-31 19:27"
-      }
+      "players": null,
+      "risk": null
     },
     {
-      "id": "747",
-      "time": "2027-01-01 11:00",
-      "league": "NBA",
-      "home": "피닉스 선즈",
-      "away": "뉴욕 닉스",
-      "market": "농구 승패",
-      "deadline": "2026-12-31 23:00",
+      "id": "884",
+      "time": "2027-01-02 14:00",
+      "league": "KOVO 남자",
+      "home": "한국전력 빅스톰",
+      "away": "KB손해보험 스타즈",
+      "market": "배구 승패",
+      "deadline": "2027-01-02 14:00",
       "labels": [
         "승",
         "패"
       ],
       "odds": [
-        1.98,
-        1.62
+        1.24,
+        3.15
       ],
       "probs": [
-        45.0,
-        55.0
+        71.8,
+        28.2
+      ],
+      "payout_rate": 89.0,
+      "prev_odds": [
+        null,
+        null
+      ],
+      "prev_probs": null,
+      "odds_changed_at": null,
+      "expected_score": {
+        "kind": "volleyball",
+        "home": 2.5662111744000002,
+        "away": 1.4434937855999999,
+        "display": "3 : 1",
+        "label": "예상 세트 스코어",
+        "detail": "세트 스코어 확률 3:1 28% · 3:0 26% · 3:2 20% · 예상 총득점 183점",
+        "basis": "세트핸디캡 -1.5 · 언더오버 182.5 기준"
+      },
+      "markets": [
+        {
+          "id": "884",
+          "market": "배구 승패",
+          "type": "일반 승패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.24,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 3.15,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "885",
+          "market": "배구 세트핸디캡",
+          "type": "일반 세트핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.6,
+              "line": -1.5
+            },
+            {
+              "label": "패",
+              "odds": 2.01,
+              "line": 1.5
+            }
+          ]
+        },
+        {
+          "id": "886",
+          "market": "배구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.83,
+              "line": 182.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.73,
+              "line": 182.5
+            }
+          ]
+        },
+        {
+          "id": "887",
+          "market": "배구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": null,
+      "evidence": null,
+      "grade": {
+        "grade": "A",
+        "score": 32.7,
+        "pick": "승",
+        "pick_prob": 71.8,
+        "reasons": [
+          "최고 확률 71.8%"
+        ]
+      },
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "888",
+      "time": "2027-01-02 16:00",
+      "league": "WKBL",
+      "home": "신한은행 에스버드",
+      "away": "하나은행",
+      "market": "농구 승패",
+      "deadline": "2027-01-02 16:00",
+      "labels": [
+        "승",
+        "패"
+      ],
+      "odds": [
+        1.47,
+        2.26
+      ],
+      "probs": [
+        60.6,
+        39.4
       ],
       "payout_rate": 89.1,
       "prev_odds": [
@@ -1514,113 +845,368 @@
       "odds_changed_at": null,
       "expected_score": {
         "kind": "points",
-        "home": 105.5075264918618,
-        "away": 107.67676272854777,
-        "display": "106 : 108",
+        "home": 69.79334010513709,
+        "away": 66.50481201938705,
+        "display": "70 : 67",
         "label": "예상 스코어 (시장 역산)",
-        "detail": "예상 총점 213점 · 점수 차 2.2점 (원정 우세)",
-        "basis": "핸디캡 +2.5 · 언더오버 213.5 기준"
+        "detail": "예상 총점 136점 · 점수 차 3.3점 (홈 우세)",
+        "basis": "핸디캡 -3.5 · 언더오버 136.5 기준"
       },
       "markets": [
         {
-          "id": "747",
+          "id": "888",
           "market": "농구 승패",
           "type": "일반 승패",
           "options": [
             {
               "label": "승",
-              "odds": 1.98,
+              "odds": 1.47,
               "line": null
             },
             {
               "label": "패",
-              "odds": 1.62,
+              "odds": 2.26,
               "line": null
             }
           ]
         },
         {
-          "id": "748",
+          "id": "889",
+          "market": "농구 승5패",
+          "type": "승N패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 2.14,
+              "line": null
+            },
+            {
+              "label": "5",
+              "odds": 2.4,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 3.95,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "890",
           "market": "농구 핸디캡",
           "type": "일반 소수핸디캡",
           "options": [
             {
               "label": "승",
-              "odds": 1.74,
-              "line": 2.5
+              "odds": 1.82,
+              "line": -3.5
             },
             {
               "label": "패",
-              "odds": 1.82,
-              "line": -2.5
+              "odds": 1.74,
+              "line": 3.5
             }
           ]
         },
         {
-          "id": "749",
+          "id": "891",
           "market": "농구 언더오버",
           "type": "일반 언더오버",
           "options": [
             {
               "label": "언더",
               "odds": 1.75,
-              "line": 213.5
+              "line": 136.5
             },
             {
               "label": "오버",
               "odds": 1.81,
-              "line": 213.5
+              "line": 136.5
+            }
+          ]
+        },
+        {
+          "id": "892",
+          "market": "농구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
             }
           ]
         }
       ],
-      "flow": [
+      "flow": null,
+      "evidence": null,
+      "grade": {
+        "grade": "C",
+        "score": 15.9,
+        "pick": "승",
+        "pick_prob": 60.6,
+        "reasons": [
+          "최고 확률 60.6%"
+        ]
+      },
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "893",
+      "time": "2027-01-02 16:00",
+      "league": "KOVO 여자",
+      "home": "IBK기업은행 알토스",
+      "away": "흥국생명 핑크스파이더스",
+      "market": "배구 승패",
+      "deadline": "2027-01-02 16:00",
+      "labels": [
+        "승",
+        "패"
+      ],
+      "odds": [
+        1.31,
+        2.78
+      ],
+      "probs": [
+        68.0,
+        32.0
+      ],
+      "payout_rate": 89.0,
+      "prev_odds": [
+        null,
+        null
+      ],
+      "prev_probs": null,
+      "odds_changed_at": null,
+      "expected_score": {
+        "kind": "volleyball",
+        "home": 2.5359476058,
+        "away": 1.4893660542,
+        "display": "3 : 1",
+        "label": "예상 세트 스코어",
+        "detail": "세트 스코어 확률 3:1 28% · 3:0 25% · 3:2 21% · 예상 총득점 180점",
+        "basis": "세트핸디캡 -1.5 · 언더오버 179.5 기준"
+      },
+      "markets": [
         {
-          "time": "2026-12-31 19:24",
-          "home_prob": 45.0
+          "id": "893",
+          "market": "배구 승패",
+          "type": "일반 승패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.31,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 2.78,
+              "line": null
+            }
+          ]
         },
         {
-          "time": "2027-01-01 22:28",
-          "home_prob": 45.0
+          "id": "894",
+          "market": "배구 세트핸디캡",
+          "type": "일반 세트핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.67,
+              "line": -1.5
+            },
+            {
+              "label": "패",
+              "odds": 1.91,
+              "line": 1.5
+            }
+          ]
+        },
+        {
+          "id": "895",
+          "market": "배구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.78,
+              "line": 179.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.78,
+              "line": 179.5
+            }
+          ]
+        },
+        {
+          "id": "896",
+          "market": "배구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.8,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.8,
+              "line": null
+            }
+          ]
         }
       ],
-      "evidence": {
-        "lines": [
-          "원정팀 최근 경기: 뉴욕 닉스는 브루클린전 승리로 4연패를 끊고 최근 분위기를 반전했습니다.",
-          "원정팀 최근 경기: 타운스는 시즌 개막 이후 30경기 연속 더블더블을 기록하며 활약했습니다.",
-          "종합: 뉴욕 닉스가 최근 연패를 끊고 승리를 거두며 상승세를 탄 반면 피닉스 선즈에 대한 최신 정보는 없어 원정팀인 뉴욕 닉스가 우세합니다."
-        ],
-        "sources": [
-          "https://m.dongqiudi.com/ko/news/535832"
-        ],
-        "factors": [
-          {
-            "label": "원정팀 최근 경기",
-            "side": "home",
-            "strength": 2,
-            "delta_pp": 2.49
-          },
-          {
-            "label": "원정팀 최근 경기",
-            "side": "away",
-            "strength": 2,
-            "delta_pp": -2.49
-          }
-        ],
-        "adjusted_probs": [
-          45.0,
-          55.0
-        ],
-        "total_pp": 0.0,
-        "updated_at": "2026-12-31 19:27"
+      "flow": null,
+      "evidence": null,
+      "grade": {
+        "grade": "B",
+        "score": 27.0,
+        "pick": "승",
+        "pick_prob": 68.0,
+        "reasons": [
+          "최고 확률 68.0%"
+        ]
       },
+      "players": null,
+      "risk": null
+    },
+    {
+      "id": "897",
+      "time": "2027-01-02 17:40",
+      "league": "호주 A리그",
+      "home": "시드니FC",
+      "away": "브리즈번 로어",
+      "market": "축구 승무패",
+      "deadline": "2027-01-02 17:40",
+      "labels": [
+        "승",
+        "무",
+        "패"
+      ],
+      "odds": [
+        1.71,
+        3.5,
+        3.75
+      ],
+      "probs": [
+        51.4,
+        25.1,
+        23.4
+      ],
+      "payout_rate": 87.9,
+      "prev_odds": [
+        null,
+        null,
+        null
+      ],
+      "prev_probs": null,
+      "odds_changed_at": null,
+      "expected_score": {
+        "kind": "soccer",
+        "home": 1.6000000000000008,
+        "away": 1.0000000000000002,
+        "display": "1.6 : 1.0",
+        "label": "예상 득점 (포아송 역산)",
+        "detail": "가장 확률 높은 스코어 1:1 12% · 1:0 12% · 2:1 10%",
+        "basis": "승무패 확률 · 언더오버 2.5 기준"
+      },
+      "markets": [
+        {
+          "id": "897",
+          "market": "축구 승무패",
+          "type": "승무패",
+          "options": [
+            {
+              "label": "승",
+              "odds": 1.71,
+              "line": null
+            },
+            {
+              "label": "무",
+              "odds": 3.5,
+              "line": null
+            },
+            {
+              "label": "패",
+              "odds": 3.75,
+              "line": null
+            }
+          ]
+        },
+        {
+          "id": "898",
+          "market": "축구 핸디캡",
+          "type": "일반 정수핸디캡",
+          "options": [
+            {
+              "label": "승",
+              "odds": 3.05,
+              "line": -1.0
+            },
+            {
+              "label": "무",
+              "odds": 3.35,
+              "line": 1.0
+            },
+            {
+              "label": "패",
+              "odds": 1.96,
+              "line": 1.0
+            }
+          ]
+        },
+        {
+          "id": "899",
+          "market": "축구 언더오버",
+          "type": "일반 언더오버",
+          "options": [
+            {
+              "label": "언더",
+              "odds": 1.86,
+              "line": 2.5
+            },
+            {
+              "label": "오버",
+              "odds": 1.71,
+              "line": 2.5
+            }
+          ]
+        },
+        {
+          "id": "900",
+          "market": "축구 SUM",
+          "type": "일반 홀짝",
+          "options": [
+            {
+              "label": "홀",
+              "odds": 1.81,
+              "line": null
+            },
+            {
+              "label": "짝",
+              "odds": 1.79,
+              "line": null
+            }
+          ]
+        }
+      ],
+      "flow": null,
+      "evidence": null,
       "grade": {
         "grade": "D",
-        "score": 7.5,
-        "pick": "패",
-        "pick_prob": 55.0,
+        "score": 2.1,
+        "pick": "승",
+        "pick_prob": 51.4,
         "reasons": [
-          "최고 확률 55.0%"
+          "최고 확률 51.4%"
         ]
       },
       "players": null,
