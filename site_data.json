@@ -2139,7 +2139,7 @@
   ],
   "report": {
     "total": 10,
-    "pending": 15,
+    "pending": 16,
     "hits": 8,
     "hit_rate": 80.0,
     "avg_pick_prob": 67.7,
