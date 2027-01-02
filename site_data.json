@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-02 11:05",
+  "generated_at": "2027-01-02 12:00",
   "date": "2027-01-02",
   "matches": [
     {
@@ -115,7 +115,7 @@
           "home_prob": 26.4
         },
         {
-          "time": "2027-01-02 11:05",
+          "time": "2027-01-02 12:00",
           "home_prob": 26.4
         }
       ],
@@ -439,7 +439,7 @@
           "home_prob": 49.2
         },
         {
-          "time": "2027-01-02 11:05",
+          "time": "2027-01-02 12:00",
           "home_prob": 49.2
         }
       ],
@@ -621,7 +621,7 @@
           "home_prob": 69.0
         },
         {
-          "time": "2027-01-02 11:05",
+          "time": "2027-01-02 12:00",
           "home_prob": 69.0
         }
       ],
@@ -772,7 +772,7 @@
           "home_prob": 58.6
         },
         {
-          "time": "2027-01-02 11:05",
+          "time": "2027-01-02 12:00",
           "home_prob": 58.6
         }
       ],
@@ -923,22 +923,166 @@
           "home_prob": 43.4
         },
         {
-          "time": "2027-01-02 11:05",
+          "time": "2027-01-02 12:00",
           "home_prob": 43.4
         }
       ],
-      "evidence": null,
+      "evidence": {
+        "lines": [
+          "부상·결장: 삼성생명은 이주현이 손등 부상으로 전력에서 이탈해 있다.",
+          "홈팀 최근 경기: 삼성생명은 최근 2경기 연속 3점슛 성공률 42% 이상을 기록하며 외곽 감각이 살아나 있다.",
+          "원정팀 최근 경기: BNK 썸은 최근 골밑 실점이 많고 높이 수비에서 약점을 보이고 있다.",
+          "종합: 삼성생명은 외곽 화력이 살아나고 있는 반면, BNK 썸은 골밑 수비 약점과 높이 부실 문제를 안고 있어 삼성생명이 유리하다."
+        ],
+        "sources": [
+          "https://www.youtube.com/watch?v=SCbEzFy9O8E"
+        ],
+        "factors": [
+          {
+            "label": "부상·결장",
+            "side": "away",
+            "strength": 2,
+            "delta_pp": -2.44
+          },
+          {
+            "label": "홈팀 최근 경기",
+            "side": "home",
+            "strength": 2,
+            "delta_pp": 2.44
+          },
+          {
+            "label": "원정팀 최근 경기",
+            "side": "home",
+            "strength": 2,
+            "delta_pp": 2.47
+          }
+        ],
+        "adjusted_probs": [
+          45.9,
+          54.1
+        ],
+        "total_pp": 2.47,
+        "updated_at": "2027-01-02 12:00"
+      },
       "grade": {
         "grade": "D",
-        "score": 9.9,
+        "score": 1.2,
         "pick": "패",
-        "pick_prob": 56.6,
+        "pick_prob": 54.1,
         "reasons": [
-          "최고 확률 56.6%"
+          "최고 확률 54.1%",
+          "근거가 -2.5%p 반대"
         ]
       },
-      "players": null,
-      "risk": null
+      "players": {
+        "home": [],
+        "away": [
+          {
+            "name": "이소희",
+            "position": "가드",
+            "role": "득점원",
+            "ace": true,
+            "importance": 3,
+            "status": "available",
+            "detail": "타박상 회복 후 정상 출전 예정임"
+          },
+          {
+            "name": "김소니아",
+            "position": "포워드",
+            "role": "핵심 포워드",
+            "ace": false,
+            "importance": 3,
+            "status": "doubt",
+            "detail": "무릎 부상으로 이탈했으나 복귀를 조율 중임"
+          },
+          {
+            "name": "박혜진",
+            "position": "가드",
+            "role": "베테랑 가드",
+            "ace": false,
+            "importance": 2,
+            "status": "available",
+            "detail": "부상 복귀 후 출전하며 경기 감각을 올리는 중임"
+          },
+          {
+            "name": "후지모토 마코",
+            "position": "아시아쿼터",
+            "role": "골밑 자원",
+            "ace": false,
+            "importance": 1,
+            "status": "out",
+            "detail": "무릎 연골 손상으로 시즌 아웃 판정을 받았음"
+          },
+          {
+            "name": "한연우",
+            "position": "포워드",
+            "role": "로테이션 자원",
+            "ace": false,
+            "importance": 1,
+            "status": "out",
+            "detail": "부상으로 이탈하여 올스타 휴식기 후 복귀 예상"
+          }
+        ]
+      },
+      "risk": {
+        "home": {
+          "score": null,
+          "level": "자료 부족",
+          "ace": null,
+          "concerns": []
+        },
+        "away": {
+          "score": 50.2,
+          "level": "높음",
+          "ace": {
+            "name": "이소희",
+            "position": "가드",
+            "role": "득점원",
+            "ace": true,
+            "importance": 3,
+            "status": "available",
+            "detail": "타박상 회복 후 정상 출전 예정임"
+          },
+          "concerns": [
+            {
+              "name": "김소니아",
+              "position": "포워드",
+              "role": "핵심 포워드",
+              "ace": false,
+              "importance": 3,
+              "status": "doubt",
+              "detail": "무릎 부상으로 이탈했으나 복귀를 조율 중임",
+              "risk": 35.8,
+              "share": 59.8
+            },
+            {
+              "name": "후지모토 마코",
+              "position": "아시아쿼터",
+              "role": "골밑 자원",
+              "ace": false,
+              "importance": 1,
+              "status": "out",
+              "detail": "무릎 연골 손상으로 시즌 아웃 판정을 받았음",
+              "risk": 12.0,
+              "share": 20.1
+            },
+            {
+              "name": "한연우",
+              "position": "포워드",
+              "role": "로테이션 자원",
+              "ace": false,
+              "importance": 1,
+              "status": "out",
+              "detail": "부상으로 이탈하여 올스타 휴식기 후 복귀 예상",
+              "risk": 12.0,
+              "share": 20.1
+            }
+          ]
+        },
+        "verdict": "가장 큰 우려: BNK 썸 김소니아 출전 불투명 — 팀 내 우려 요인 비중 60%",
+        "max_score": 50.2,
+        "updated_at": "2027-01-02 12:00"
+      }
     },
     {
       "id": "884",
@@ -1052,22 +1196,217 @@
           "home_prob": 71.8
         },
         {
-          "time": "2027-01-02 11:05",
+          "time": "2027-01-02 12:00",
           "home_prob": 71.8
         }
       ],
-      "evidence": null,
+      "evidence": {
+        "lines": [
+          "원정팀 최근 경기: 한국전력은 최근 현대캐피탈과 OK저축은행에 패하며 2연패를 기록했다.",
+          "상대 전적: 역대 맞대결 상대 전적에서 한국전력이 우세를 보이고 있다.",
+          "종합: 최근 연승을 거두며 상승세를 탄 홈팀 KB손해보험이 최근 연패 중인 원정팀 한국전력을 상대로 유리한 흐름을 보이고 있다."
+        ],
+        "sources": [
+          "https://onca888.com/analysis/919?page=19",
+          "https://aipicklab.vercel.app/analysis/kovo-kbsonhaeboheom-seutajeu-vs-hangukjeonryeok-bikseutom-20261208"
+        ],
+        "factors": [
+          {
+            "label": "원정팀 최근 경기",
+            "side": "home",
+            "strength": 2,
+            "delta_pp": 1.98
+          },
+          {
+            "label": "상대 전적",
+            "side": "away",
+            "strength": 1,
+            "delta_pp": -0.78
+          }
+        ],
+        "adjusted_probs": [
+          73.0,
+          27.0
+        ],
+        "total_pp": 1.2,
+        "updated_at": "2027-01-02 12:00"
+      },
       "grade": {
-        "grade": "A",
-        "score": 32.7,
+        "grade": "B",
+        "score": 31.4,
         "pick": "승",
-        "pick_prob": 71.8,
+        "pick_prob": 73.0,
         "reasons": [
-          "최고 확률 71.8%"
+          "최고 확률 73.0%",
+          "근거가 +1.2%p 뒷받침",
+          "선택 쪽 우려 지수가 더 높음"
         ]
       },
-      "players": null,
-      "risk": null
+      "players": {
+        "home": [
+          {
+            "name": "신영석",
+            "position": "MB",
+            "role": "미들블로커 올스타 후보",
+            "ace": true,
+            "importance": 3,
+            "status": "unknown",
+            "detail": "올스타 팬투표 후보로 선정됨."
+          },
+          {
+            "name": "이민규",
+            "position": "S",
+            "role": "세터 올스타 후보",
+            "ace": false,
+            "importance": 2,
+            "status": "unknown",
+            "detail": "올스타 팬투표 후보로 명단에 포함됨."
+          },
+          {
+            "name": "진지위",
+            "position": "MB",
+            "role": "미들블로커 올스타 후보",
+            "ace": false,
+            "importance": 2,
+            "status": "unknown",
+            "detail": "올스타 팬투표 후보에 이름을 올림."
+          },
+          {
+            "name": "우스만",
+            "position": "OH",
+            "role": "아웃사이드 히터 올스타 후보",
+            "ace": false,
+            "importance": 2,
+            "status": "unknown",
+            "detail": "올스타 팬투표 후보로 선정됨."
+          }
+        ],
+        "away": [
+          {
+            "name": "아히",
+            "position": "OP",
+            "role": "득점 에이스",
+            "ace": true,
+            "importance": 3,
+            "status": "available",
+            "detail": "대한항공전 전위에 나서 승리를 이끎."
+          },
+          {
+            "name": "나경복",
+            "position": "OH",
+            "role": "주전 아웃사이드 히터",
+            "ace": false,
+            "importance": 2,
+            "status": "available",
+            "detail": "대한항공전 선발로 출전해 활약함."
+          },
+          {
+            "name": "박상하",
+            "position": "MB",
+            "role": "주전 미들블로커",
+            "ace": false,
+            "importance": 2,
+            "status": "available",
+            "detail": "대한항공전 선발 출전 및 서브에이스 기록."
+          },
+          {
+            "name": "황경민",
+            "position": "OH",
+            "role": "주전 아웃사이드 히터",
+            "ace": false,
+            "importance": 2,
+            "status": "available",
+            "detail": "대한항공전 선발로 출전함."
+          },
+          {
+            "name": "황택의",
+            "position": "S",
+            "role": "주전 세터",
+            "ace": false,
+            "importance": 2,
+            "status": "available",
+            "detail": "대한항공전 선발 세터로 경기를 조율함."
+          }
+        ]
+      },
+      "risk": {
+        "home": {
+          "score": 22.0,
+          "level": "보통",
+          "ace": {
+            "name": "신영석",
+            "position": "MB",
+            "role": "미들블로커 올스타 후보",
+            "ace": true,
+            "importance": 3,
+            "status": "unknown",
+            "detail": "올스타 팬투표 후보로 선정됨."
+          },
+          "concerns": [
+            {
+              "name": "신영석",
+              "position": "MB",
+              "role": "미들블로커 올스타 후보",
+              "ace": true,
+              "importance": 3,
+              "status": "unknown",
+              "detail": "올스타 팬투표 후보로 선정됨.",
+              "risk": 10.5,
+              "share": 43.8
+            },
+            {
+              "name": "이민규",
+              "position": "S",
+              "role": "세터 올스타 후보",
+              "ace": false,
+              "importance": 2,
+              "status": "unknown",
+              "detail": "올스타 팬투표 후보로 명단에 포함됨.",
+              "risk": 4.5,
+              "share": 18.8
+            },
+            {
+              "name": "진지위",
+              "position": "MB",
+              "role": "미들블로커 올스타 후보",
+              "ace": false,
+              "importance": 2,
+              "status": "unknown",
+              "detail": "올스타 팬투표 후보에 이름을 올림.",
+              "risk": 4.5,
+              "share": 18.8
+            },
+            {
+              "name": "우스만",
+              "position": "OH",
+              "role": "아웃사이드 히터 올스타 후보",
+              "ace": false,
+              "importance": 2,
+              "status": "unknown",
+              "detail": "올스타 팬투표 후보로 선정됨.",
+              "risk": 4.5,
+              "share": 18.8
+            }
+          ]
+        },
+        "away": {
+          "score": 0.0,
+          "level": "낮음",
+          "ace": {
+            "name": "아히",
+            "position": "OP",
+            "role": "득점 에이스",
+            "ace": true,
+            "importance": 3,
+            "status": "available",
+            "detail": "대한항공전 전위에 나서 승리를 이끎."
+          },
+          "concerns": []
+        },
+        "verdict": "한국전력 빅스톰 쪽 부상 우려가 상대적으로 큽니다",
+        "max_score": 22.0,
+        "updated_at": "2027-01-02 12:00"
+      }
     },
     {
       "id": "888",
@@ -1203,7 +1542,7 @@
           "home_prob": 60.6
         },
         {
-          "time": "2027-01-02 11:05",
+          "time": "2027-01-02 12:00",
           "home_prob": 60.6
         }
       ],
@@ -1332,7 +1671,7 @@
           "home_prob": 68.0
         },
         {
-          "time": "2027-01-02 11:05",
+          "time": "2027-01-02 12:00",
           "home_prob": 68.0
         }
       ],
@@ -1475,7 +1814,7 @@
           "home_prob": 51.4
         },
         {
-          "time": "2027-01-02 11:05",
+          "time": "2027-01-02 12:00",
           "home_prob": 51.4
         }
       ],
